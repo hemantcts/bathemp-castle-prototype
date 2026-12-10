@@ -9,7 +9,9 @@
 
   /* ---------- intro: navy doors open once per visit ---------- */
   const intro = q('[data-intro]');
-  let seen = false; try { seen = !!sessionStorage.getItem('be-intro-seen'); } catch (e) {}
+  // client review: show the doors on every load. For launch, switch back to once per visit:
+  // let seen = false; try { seen = !!sessionStorage.getItem('be-intro-seen'); } catch (e) {}
+  const seen = false;
   if (intro && !seen && !reduced) {
     intro.hidden = false; document.documentElement.style.overflow = 'hidden';
     let entering = false, timer;
