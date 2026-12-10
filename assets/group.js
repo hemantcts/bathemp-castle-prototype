@@ -145,7 +145,7 @@
       <div class="mbar"><div class="wrap">${m.feat ? `<a href="${url(m.feat.u)}">View all ${esc(m.label.toLowerCase())} →</a>` : ''}<span>Need help choosing? <a href="${url('/experience-centre/')}">Book a showroom visit</a> · (905) 944-0060</span></div></div></div></li>`
     : `<li><a href="${url(m.u)}"${m.sale ? ' class="sale"' : ''}>${m.label}${m.badge ? `<em class="nbadge" aria-label="up to ${esc(m.badge)}"><small>up to</small> ${esc(m.badge)}</em>` : ''}</a></li>`).join('');
   $('#hdr').outerHTML = `
-  <div class="util"><div class="wrap"><nav class="sisters" aria-label="Our brands">${brands.map(b => `<a href="${b.href}"${S.active.includes(b.id) ? ' aria-current="true"' : ''}>${b.name} ${b.sub}</a>`).join('')}</nav><div class="r"><a href="#" onclick="return false">(905) 944-0060</a><a href="${url(S.showroomLive)}">Visit the showroom</a><a class="uic" href="${url('/my-account/')}" aria-label="My account">${ico.user}</a><a class="uic" href="${url('/wishlist/')}" aria-label="Wishlist">${ico.heart}<span class="n" data-wish-n></span></a>${S.usd ? `<div class="cur" role="group" aria-label="Currency"><button data-cur="CAD">CAD</button><button data-cur="USD">USD</button></div>` : ''}</div></div></div>
+  <div class="util"><div class="wrap"><div class="l"><a href="tel:+19059440060"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(905) 944-0060</a><span class="usep"></span><a href="${url(S.showroomLive)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visit the showroom</a></div><nav class="sisters" aria-label="Our brands">${brands.map(b => `<a href="${b.href}"${S.active.includes(b.id) ? ' aria-current="true"' : ''}>${b.name} ${b.sub}</a>`).join('')}</nav><div class="r">${S.usd ? `<div class="cur" role="group" aria-label="Currency"><button data-cur="CAD">CAD</button><button data-cur="USD">USD</button></div>` : ''}</div></div></div>
   <header class="hdr" id="top">
     <div class="wrap bar">
       <button class="tool burger" aria-label="Menu" data-open-drawer>${ico.menu}</button>
@@ -154,6 +154,8 @@
       <nav class="nav" aria-label="Main"><div class="wrap"><ul>${navHtml}</ul></div></nav>
       <div class="tools">
         <button class="tool" aria-label="Search" data-open-search>${ico.search}</button>
+        <a class="tool hide-sm" href="${url('/my-account/')}" aria-label="My account">${ico.user}</a>
+        <a class="tool" href="${url('/wishlist/')}" aria-label="Wishlist">${ico.heart}<span class="n" data-wish-n></span></a>
         <a class="tool" href="${url('/cart/')}" aria-label="Cart" data-open-cart>${ico.bag}<span class="n" data-cart-n></span></a>
       </div>
     </div>

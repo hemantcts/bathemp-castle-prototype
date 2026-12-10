@@ -1,0 +1,189 @@
+/* Client sample (2026-12-10): navy + burgundy on ivory, serif headings, three brand logos left with the menu
+   underneath, light sections with navy feature bands. Loaded last; markup and live links are unchanged. */
+:root{
+  --navy:#13243b; --navy-2:#1b3150; --wine:#8c1d2f; --wine-2:#a32437; --ivory:#f7f4ef; --sand:#ece6dc;
+  --serif:"Cormorant Garamond",Georgia,serif; --char:var(--navy); --ink:#16202c; --accent:var(--wine);
+}
+body{background:#fff;color:var(--ink)}
+
+/* ---------- type ---------- */
+h1,h2,.h2,.h1x,.sh h2,.split h2,.visit h2,.pbanner h1,.phead h1,.tile b,.onestop h3,.proj b,.projlist b,.modal h3,.cquotes blockquote{font-family:var(--serif)!important;letter-spacing:0!important}
+h1,h2,.h2,.sh h2,.pbanner h1,.phead h1{font-weight:600!important;color:inherit}
+.sh h2{font-size:clamp(30px,3vw,44px)!important;line-height:1.05;color:var(--navy)}
+.sec.dark .sh h2,.split h2,.visit h2{color:#fff}
+.eyebrow{font:600 11.5px var(--body)!important;letter-spacing:.24em!important;text-transform:uppercase!important;opacity:1}
+
+/* section header: title + short burgundy rule, "View all" link in burgundy on the right */
+.sh>div:first-child{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.sh>div:first-child::after{content:"";width:clamp(60px,9vw,130px);height:1px;background:var(--wine)}
+.sh>div:first-child p{flex-basis:100%;order:3;margin:6px 0 0}
+.more{color:var(--wine)!important;border-bottom:0!important;font:600 14px var(--body)!important}
+.sec.dark .more,.split .more{color:#fff!important}
+.center-sh>div:first-child{justify-content:center}
+.center-sh>div:first-child::after{display:none}
+
+/* ---------- buttons: burgundy primary, outline secondary ---------- */
+.btn{height:44px;padding:0 20px;font:600 14px var(--body)!important;border:1px solid var(--wine);background:var(--wine);color:#fff;border-radius:2px}
+.btn:hover{background:var(--wine-2);border-color:var(--wine-2);color:#fff}
+.btn svg{display:inline!important;width:16px;height:16px}
+.btn.line{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.line:hover{background:var(--navy);color:#fff}
+.hero .btn.light,.split .btn.light,.visit .btn.light,.xhero .btn.light,.pbanner .btn.light{height:44px!important;padding:0 20px!important;border:1px solid #fff!important;border-bottom:1px solid #fff!important;font-size:14px!important;margin-right:12px;background:transparent;color:#fff}
+.hero .btn.light:first-of-type,.split .acts .btn.light:first-child,.visit .btn.light:last-of-type,.xhero .btn.light:first-of-type,.pbanner .btn.light:first-of-type{background:var(--wine)!important;border-color:var(--wine)!important}
+.hero .btn.light:hover,.split .btn.light:hover,.visit .btn.light:hover,.pbanner .btn.light:hover{opacity:1;background:#fff!important;color:var(--navy)!important;border-color:#fff!important}
+.card .btn.dark,.btn.dark{background:var(--navy);border-color:var(--navy)}
+.ilink{color:var(--navy)}
+
+/* ---------- top bar (navy): phone + showroom left, currency right ---------- */
+.util{background:var(--navy);color:#fff}
+.util .wrap{height:36px;justify-content:space-between}
+.util .l{display:flex;align-items:center;gap:16px;font:500 13px var(--body)}
+.util .l a{display:inline-flex;align-items:center;gap:8px}
+.util .l svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:1.6}
+.usep{width:1px;height:14px;background:rgba(255,255,255,.35)}
+.util .sisters,.util .uic{display:none!important}
+.cur{border-color:rgba(255,255,255,.4)}
+.cur button[aria-pressed=true]{background:var(--wine);color:#fff}
+
+/* ---------- header (white): three brand logos left, icons right, menu row underneath ---------- */
+.hdr,body[data-page=home] .hdr{position:sticky;top:0;margin-bottom:0!important;background:#fff!important;color:var(--navy)!important;border-bottom:1px solid #e7e2da;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.bar{display:grid!important;grid-template-columns:auto 1fr auto;grid-template-areas:"trio . tools" "nav nav nav";height:auto!important;column-gap:20px}
+.bar>.logos-own{display:none!important}
+.bar .trio{display:flex!important;grid-area:trio;align-items:center;gap:clamp(16px,2vw,30px);height:78px}
+.bar .trio .logo{opacity:1!important}
+.bar .trio .sep{width:1px;height:38px;background:#d9d2c6;opacity:1}
+.bar .tools{grid-area:tools;justify-self:end}
+.bar .burger{grid-area:trio;display:none}
+.bar .nav{grid-area:nav;border-top:1px solid #eee9e1}
+.nav>.wrap>ul{justify-content:space-between!important;gap:12px!important}
+.nav>.wrap>ul>li>a,.nav>.wrap>ul>li>button{height:46px!important;font:500 14px var(--body)!important;color:var(--navy)!important;border-bottom:2px solid transparent}
+.nav>.wrap>ul>li>a:hover,.nav li.open>button,.nav>.wrap>ul>li>button:hover{border-color:var(--wine)!important}
+.nav button svg{display:inline!important;width:9px;height:9px;margin-left:2px}
+.nav .sale{color:var(--wine)!important;font-weight:600!important}
+.nav .nbadge{display:none!important}
+.tool svg{stroke:var(--navy)!important}
+.tool .n,body[data-page=home] .hdr .tool .n{background:var(--wine)!important;color:#fff!important}
+
+/* brand marks in their colours: Bath Emporium blue drop, Castle red */
+.logo{color:var(--navy)}
+.logo b{font:500 15px/1.12 var(--mark)!important;letter-spacing:.16em!important;color:var(--navy)}
+.logo b small{font-size:1em!important}
+.logo svg{width:32px!important;height:32px!important;stroke-width:1.8}
+.trio .logo:nth-of-type(1) svg{color:#1f5ea8}
+.trio .logo:nth-of-type(2) svg,.trio .logo:nth-of-type(3) svg{color:var(--wine)}
+
+/* option B keeps the logos centred */
+.hdr-center .bar{grid-template-columns:1fr auto 1fr;grid-template-areas:". trio tools" "nav nav nav"}
+.hdr-center .bar .trio{justify-content:center}
+.hdr-center .nav>.wrap>ul{justify-content:center!important;gap:26px!important}
+
+/* ---------- hero: copy left, burgundy primary button ---------- */
+.hero{height:min(74vh,700px);min-height:480px}
+.slide::after{background:linear-gradient(90deg,rgba(10,18,30,.78) 0%,rgba(10,18,30,.45) 45%,rgba(10,18,30,.05) 80%)}
+.hero .copy{text-align:left;bottom:clamp(56px,10vh,110px)}
+.hero h1,.hero h2.h1,.hero .h1x,.hero p{margin-left:0!important;margin-right:0!important}
+.hero h1,.hero h2.h1,.hero .h1x{font:600 clamp(42px,4.8vw,70px)/1.02 var(--serif)!important;max-width:13ch}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:14px}
+.hero .eyebrow::after{content:"";width:50px;height:1px;background:rgba(255,255,255,.7)}
+
+/* ---------- sections: ivory/white instead of charcoal ---------- */
+body[data-page=home] .sec:not(.stone),body[data-page=home] .feat,body[data-page=home] .igsec{background:#fff!important;color:var(--ink)!important}
+body[data-page=home] .sec:not(.stone) .sh p,body[data-page=home] .feat p,body[data-page=home] .intro p{color:#555!important}
+body[data-page=home] .sec.stone{background:var(--ivory)!important}
+body[data-page=home] .btn.line{border-color:var(--navy)!important;color:var(--navy)!important}
+body[data-page=home] .btn.line:hover{background:var(--navy)!important;color:#fff!important}
+body[data-page=home] .intro .btn:not(.line){background:var(--wine)!important;color:#fff!important;border-color:var(--wine)!important}
+body[data-page=home] .cquotes figure{border-color:#e7e2da}
+body[data-page=home] .cquotes blockquote{color:var(--ink)}
+body[data-page=home] .trust svg{stroke:var(--wine)!important}
+body[data-page=home] .trust span{color:#666!important}
+body[data-page=home] section:has(>.wrap.trust){background:#fff!important;color:var(--ink)!important;border-top:1px solid #eee9e1}
+.sec{padding:clamp(40px,5vw,72px) 0}
+
+/* featured brands strip: label left in burgundy, logos in a row */
+.brandsec,body .brandsec{background:var(--ivory)!important;padding:18px 0!important}
+.brandsec .wrap{display:flex;align-items:center;gap:30px}
+.brandsec .eyebrow{flex:none;margin:0!important;color:var(--wine)!important;display:flex;align-items:center;gap:18px;max-width:120px;line-height:1.5}
+.brandsec .logos,body .brandsec .logos{flex:1;border:0!important}
+.brandsec .logos a{padding:10px 12px!important;border-color:#d9d2c6!important}
+body .brandsec .logos img{filter:grayscale(1) contrast(1.2);opacity:.9;max-height:34px}
+
+/* collections: four landscape cards in one row, title bottom-left */
+body[data-page=home] .tiles:not(#appliances .tiles){grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+body[data-page=home] .tile{aspect-ratio:1.55!important}
+body[data-page=home] .tile::after{background:linear-gradient(transparent 45%,rgba(10,18,30,.72))!important}
+body[data-page=home] .tile .t{inset:auto 0 0 0!important;align-items:flex-start!important;justify-content:flex-end!important;text-align:left!important;padding:18px 20px!important}
+body[data-page=home] .tile b{font:600 clamp(20px,1.7vw,28px)/1.1 var(--serif)!important;text-shadow:none}
+body[data-page=home] .tile span{font:600 13px var(--body)!important;margin-top:6px!important;border:0!important;text-shadow:none}
+body[data-page=home] .tile span svg{display:inline!important}
+body[data-page=home] .sec:has(>.wrap>.tiles) .wrap{max-width:var(--wrap)!important;padding-left:var(--gut)!important;padding-right:var(--gut)!important}
+body[data-page=home] .tile img{filter:none}
+#appliances .tiles{grid-template-columns:repeat(3,1fr)!important}
+
+/* shop by category: compact row of six (sample) */
+.catrow{display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid #eee9e1;border-bottom:1px solid #eee9e1}
+.catrow a{display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 14px;text-align:center}
+.catrow a+a{border-left:1px solid #eee9e1}
+.catrow img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.catrow a:hover img{transform:scale(1.03)}
+.catrow b{font:500 14px var(--body);color:var(--navy);display:inline-flex;align-items:center;gap:6px}
+.catrow b svg{width:14px;height:14px;stroke:var(--wine);fill:none;stroke-width:1.8}
+
+/* one-stop: three brand columns on ivory, burgundy buttons */
+body[data-page=home] .sec.dark:has(.onestop){background:var(--ivory)!important;color:var(--ink)!important}
+body[data-page=home] .sec.dark:has(.onestop) .eyebrow,body[data-page=home] .sec.dark:has(.onestop) .sh{display:none!important}
+.onestop{border-top:0!important}
+.onestop>div{padding:26px 34px!important;text-align:left}
+.onestop>div+div{border-left:1px solid #d9d2c6!important}
+.onestop svg{color:var(--wine)!important;width:40px!important;height:40px!important}
+.onestop>div:first-child svg{color:#1f5ea8!important}
+.onestop h3{color:var(--navy)!important;margin:12px 0 10px!important}
+.onestop p{color:#555!important}
+.onestop a{display:inline-flex!important;align-items:center;height:38px;padding:0 18px!important;background:var(--wine);color:#fff!important;border:0!important;font:600 13px var(--body)!important}
+.onestop a:hover{background:var(--wine-2)}
+
+/* experience centre: photo left, navy panel right */
+.split{background:var(--navy)!important}
+.split .body{padding:clamp(32px,4.5vw,70px)!important}
+.split h2{font-size:clamp(30px,3vw,46px)!important;font-weight:600!important}
+.split .eyebrow{color:#c9b9a6!important}
+
+/* featured projects: three equal cards, caption under the photo */
+.proj{grid-template-columns:repeat(3,1fr)!important;gap:18px!important}
+.proj a,.proj a:first-child{aspect-ratio:auto!important;display:flex;flex-direction:column;color:var(--ink)!important;background:var(--ivory)}
+.proj a::after{display:none!important}
+.proj img{position:static!important;width:100%;aspect-ratio:16/10;height:auto!important}
+.proj span{position:static!important;padding:14px 16px 16px}
+.proj b{font:600 20px var(--serif)!important;color:var(--navy)}
+.proj small{color:#777!important}
+
+/* instagram: title block left of the photo row */
+body[data-page=home] .igsec{background:var(--ivory)!important}
+
+/* visit: photo left, navy panel right */
+.visit{background:var(--navy)!important;grid-template-columns:1.15fr 1fr!important}
+.visit .media{order:-1}
+.visit dt{color:#c9b9a6!important}
+
+/* footer: navy */
+.ftr{background:var(--navy)!important;color:#c9d1dc}
+.ftr h4{font:600 13px var(--body)!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:#fff}
+.ftr form{border-color:rgba(255,255,255,.3)}
+.ftr form button{background:var(--wine)!important;color:#fff!important}
+.ftr .bot{border-color:rgba(255,255,255,.12)}
+
+/* inner pages pick up the palette */
+.ctaband,body[data-page=home] .ctaband{background:var(--navy)!important}
+.sec.dark{background:var(--navy)!important}
+.promo-strip{background:var(--wine)!important}
+.promo-strip .eyebrow{color:#f0d9dd!important}
+
+@media (max-width:1240px){.bar .trio .logo:not(.on),.bar .trio .sep{display:none}.bar .burger{display:grid!important;grid-area:auto}.bar{grid-template-columns:auto auto 1fr auto;grid-template-areas:"b trio . tools"}.bar .burger{grid-area:b}.bar .nav{display:none}}
+@media (max-width:1100px){body[data-page=home] .tiles:not(#appliances .tiles){grid-template-columns:repeat(2,1fr)!important}.catrow{grid-template-columns:repeat(3,1fr)}.catrow a:nth-child(4){border-left:0}}
+@media (max-width:820px){.proj{grid-template-columns:1fr!important}.onestop>div+div{border-left:0!important;border-top:1px solid #d9d2c6!important}.visit .media{order:0}.brandsec .wrap{flex-direction:column;align-items:flex-start;gap:10px}.util .l a:last-child,.usep{display:none}.catrow{grid-template-columns:repeat(2,1fr)}.catrow a:nth-child(odd){border-left:0}.bar .trio .logo.on~.logo.on{display:none}}
+.bar{row-gap:0!important;gap:0 20px!important}
+.nav>.wrap>ul>li>a.sale{color:var(--wine)!important;font-weight:600!important}
+.onestop h3{font:500 19px/1.15 var(--mark)!important;letter-spacing:.14em!important;text-transform:uppercase!important}
+body[data-page=home] .igsec .sh{margin-bottom:22px}
+@media (max-width:520px){.bar .tools .tool:nth-child(2),.bar .tools .tool:nth-child(3){display:none}.bar .tools .tool{width:38px}.logo b{font-size:13px!important}.logo svg{width:28px!important;height:28px!important}.bar{column-gap:10px!important}}
+@media (max-width:820px){.promocards{grid-template-columns:repeat(2,minmax(0,1fr))!important}.promocards .pl img{max-width:80%}}
