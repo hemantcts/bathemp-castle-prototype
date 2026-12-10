@@ -2,7 +2,8 @@
    Everything here is decoration: content and links work the same with it switched off,
    and nothing runs for visitors who ask for reduced motion. */
 (() => {
-  if (!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.__motion || !window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  window.__motion = true; // run once even if the script is included twice
   const { gsap } = window; gsap.registerPlugin(window.ScrollTrigger);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const EASE = 'power3.out';
@@ -64,7 +65,7 @@
   });
 
   /* ---------- photo cards: image opens from the bottom, card rises; staggered per row ---------- */
-  const groups = ['.tiles', '.catrow', '.proj', '.projlist', '.posts', '.onestop', '.cquotes', '.trust', '.igrail', '.cattiles', '.subtiles', '.promocards'];
+  const groups = ['.tiles', '.catrow', '.proj', '.projlist', '.posts', '.onestop', '.cquotes', '.trust', '.igrail', '.cattiles', '.subtiles', '.promocards', '.steps', '.stats-row'];
   groups.forEach(sel => $$(sel).forEach(g => {
     const items = [...g.children]; if (!items.length) return;
     onView(g, () => {
@@ -98,6 +99,9 @@
   // logos are filled in by group.js; wait for them
   const lg = document.querySelector('.brandsec .logos');
   if (lg) { if (lg.children.length) startMarquee(); else new MutationObserver((_, o) => { if (lg.children.length) { o.disconnect(); setTimeout(startMarquee, 50); } }).observe(lg, { childList: true }); }
+
+  /* ---------- numbers count up once on screen ---------- */
+  $$('[data-count]').forEach(el => onView(el, () => { const n = +el.dataset.count, o = { v: 0 }; gsap.to(o, { v: n, duration: 1.6, ease: 'power2.out', onUpdate: () => { el.textContent = el.dataset.dec ? o.v.toFixed(1) : Math.round(o.v); } }); }));
 
   /* ---------- buttons: slight magnetic pull on pointer devices ---------- */
   if (matchMedia('(hover:hover)').matches) $$('.btn').forEach(b => {

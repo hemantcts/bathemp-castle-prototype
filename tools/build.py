@@ -102,7 +102,7 @@ for pre, f in (('be', 'bathemp.html'), ('ck', 'castle.html')):
     t = re.sub(r'<body[^>]*>', '<body data-page="home" data-live="/">', t, count=1)
     t = re.sub(r'<div class="proto">.*?</div>\n', '', t, count=1)
     t = re.sub(r'<script>\s*window\.SITE = .*?</script>\s*<script src="group\.js"></script>', scripts(SITES[pre]['site']), t, flags=re.S)
-    t = re.sub(r'<script src="assets/site-[a-z]+\.js"></script>.*?<script src="assets/pages\.js"></script>', scripts(SITES[pre]['site']), t, flags=re.S)
+    t = re.sub(r'<script src="assets/site-[a-z]+\.js"></script>.*?<script src="assets/pages\.js"></script>(?:<script src="[^"]*(?:gsap|ScrollTrigger|motion)[^"]*" defer></script>)*', scripts(SITES[pre]['site']), t, flags=re.S)
     def link(m):
         host, path = m.group(1), m.group(2) or '/'
         target = ('' if (host == 'bathemp') == (pre == 'be') else ('be:' if host == 'bathemp' else 'ck:')) + path

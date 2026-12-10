@@ -230,6 +230,8 @@
     if (q) { const p = product(q.dataset.inq) || {}, m = $('#inq'); $('.prod', m).hidden = !p.n; $('.prod img', m).src = p.img || p.imgs?.[0] || ''; $('[data-n]', m).textContent = p.n || ''; $('[data-b]', m).textContent = p.b || ''; open(m); }
     const yt = e.target.closest('[data-yt]');
     if (yt) { yt.outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt.dataset.yt}?autoplay=1&rel=0" title="Project video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; return; }
+    const sc = e.target.closest('[data-scroll]');
+    if (sc) { const row = sc.parentElement.querySelector('[data-scroller]'); row.scrollBy({ left: row.clientWidth * +sc.dataset.scroll, behavior: 'smooth' }); return; }
     const v = e.target.closest('[data-video]');
     if (v) { e.preventDefault(); const m = $('#vid'), vid = $('video', m); if (vid.src !== v.dataset.video) vid.src = v.dataset.video; open(m); vid.play().catch(() => {}); }
     const l = e.target.closest('[data-lb]');

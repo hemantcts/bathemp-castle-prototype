@@ -29,3 +29,7 @@ hero-white-marble-bath: https://images.unsplash.com/photo-1700074817217-65c4191d
 hero-marble-island: https://images.unsplash.com/photo-1721523258809-fd1b908715dd
 hero-marble-oak-kitchen: https://images.unsplash.com/photo-1721523257374-5f1f7005a011
 hero-marble-flowers-kitchen: https://images.unsplash.com/photo-1721523259145-6ae9bcf6d460
+col-bath (replaced): https://images.unsplash.com/photo-1783377996788-c12d1242a87e
+col-kitchen (replaced): https://images.unsplash.com/photo-1772567732996-bc693c4a016c
+col-appliances (replaced): https://images.unsplash.com/photo-1772567732877-651f16e6e335
+col-outdoor (replaced): https://images.unsplash.com/photo-1755816764825-613e33d00473
