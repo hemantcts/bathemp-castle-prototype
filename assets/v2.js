@@ -43,7 +43,7 @@
   const mega = q('[data-mega]'), cols = q('[data-mega-cols]'), M = window.V2_MENUS || {};
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const openMenu = k => {
-    const m = M[k]; if (!m || !mega) return;
+    const m = M[k]; if (!m || !mega || innerWidth < 820) return;
     cols.innerHTML = m.cols.map(c => `<div style="display:flex;flex-direction:column;gap:11px"><div style="font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;padding-bottom:12px;margin-bottom:4px;border-bottom:1px solid #e7e2da">${esc(c.h)}</div>${c.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join('')}</div>`).join('');
     const f = q('[data-mega-feat]'); f.href = m.href; q('[data-mega-img]').style.backgroundImage = `url(${m.img})`; q('[data-mega-label]').textContent = m.feat;
     mega.hidden = false;
@@ -52,7 +52,7 @@
   qa('[data-menu]').forEach(a => {
     const k = a.dataset.menu;
     a.addEventListener('mouseenter', () => openMenu(k)); a.addEventListener('focus', () => openMenu(k));
-    a.addEventListener('click', e => { if (mega.hidden || cols.dataset.k !== k) { e.preventDefault(); openMenu(k); cols.dataset.k = k; } });
+    a.addEventListener('click', e => { if (innerWidth < 820) return; if (mega.hidden || cols.dataset.k !== k) { e.preventDefault(); openMenu(k); cols.dataset.k = k; } });
   });
   qa('[data-close-menu]').forEach(el => el.addEventListener(el.tagName === 'A' ? 'mouseenter' : 'mouseleave', closeMenu));
   addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
@@ -81,18 +81,19 @@
   /* ---------- scroll-driven scenes ---------- */
   const v = q('[data-hero-video]'); if (v) { v.muted = true; v.play().catch(() => {}); }
   const frame = () => {
-    const vh = innerHeight, vw = innerWidth, on = !reduced, hd = q('header'), hh = hd ? hd.offsetHeight : 0;
+    const vh = innerHeight, vw = innerWidth, mobile = vw < 820, on = !reduced && !mobile, hd = q('header'), hh = hd ? hd.offsetHeight : 0;
     const scene = q('[data-hero-scene]'), media = q('[data-hero-media]');
     if (scene && media) {
-      const st = media.parentElement; st.style.top = hh + 'px'; st.style.height = (vh - hh) + 'px';
+      const st = media.parentElement; if (!mobile) { st.style.top = hh + 'px'; st.style.height = (vh - hh) + 'px'; }
       const r = scene.getBoundingClientRect(), p = on ? clamp((hh - r.top) / (r.height - (vh - hh)) / 0.7) : 1, k = 1 - p;
       const side = vw < 700 ? 12 : 40; // narrower frame on phones
       media.style.clipPath = `inset(${k * 16}px ${k * side}px ${k * 24}px round ${k * 22}px)`;
     }
     const mq = q('[data-marquee]');
-    if (mq) { const r = mq.getBoundingClientRect(); mq.style.transform = on ? `translateX(${-clamp((vh - r.top) / (vh + r.height)) * Math.max(0, mq.scrollWidth - vw + 80)}px)` : ''; }
+    if (mq) { const r = mq.getBoundingClientRect(); mq.style.transform = !reduced ? `translateX(${-clamp((vh - r.top) / (vh + r.height)) * Math.max(0, mq.scrollWidth - vw + 80)}px)` : ''; }
     const hs = q('[data-hscroll]'), tr = q('[data-hscroll-track]'), bar = q('[data-hscroll-bar]');
-    if (hs && tr) {
+    if (hs && tr && mobile) { tr.style.transform = ''; }
+    else if (hs && tr) {
       const pin = tr.parentElement; pin.style.top = hh + 'px'; pin.style.height = (vh - hh) + 'px';
       const r = hs.getBoundingClientRect(), p = clamp((hh - r.top) / (r.height - (vh - hh))), dist = Math.max(0, tr.scrollWidth - vw);
       tr.style.transform = `translateX(${-p * dist}px)`;
