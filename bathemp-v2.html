@@ -80,7 +80,7 @@ a:hover{color:var(--accent,#8c1d2f)}
 @media (max-width:900px){#v2 .v2grid3{grid-template-columns:1fr!important}}
 [data-intro-door],[data-intro-seam]{pointer-events:none}
 #v2 [hidden]{display:none!important}
-@media (max-width:820px){#v2 header>div:first-child>div:first-child>a:not(:first-child),#v2 header>div:first-child>div:first-child>span,#v2 header .tool.hide-sm,#v2 header .v2cur{display:none!important}}
+@media (max-width:820px){#v2 header .tool.hide-sm,#v2 header .v2cur{display:none!important}}
 #v2 h1,#v2 h2,#v2 h3{font-family:var(--display)!important;font-weight:var(--display-w)!important;text-transform:none!important}
 #v2 h1{letter-spacing:-.025em!important}#v2 h2{letter-spacing:-.015em!important}
 #v2 header .tool{width:40px;height:40px}#v2 header .tool svg{width:21px;height:21px}
@@ -144,6 +144,17 @@ body.hdr-center #v2 header nav{justify-content:center!important;gap:clamp(18px,2
 #v2 #inquire{padding-top:64px!important;padding-bottom:40px!important}
 #v2 #inquire footer{margin-top:64px!important}
 }
+/* v2 phone logos: row 1 = three logos, row 2 = icons */
+@media (max-width:820px){
+#v2 header > div:first-child{flex-wrap:wrap!important;row-gap:0!important;padding:0 16px!important}
+#v2 header > div:first-child > div:first-child{flex:1 1 100%!important;justify-content:space-between!important;gap:6px!important;padding:12px 0 10px;border-bottom:1px solid #eee9e1}
+#v2 header > div:first-child > div:first-child > a{display:flex!important;gap:7px!important;min-width:0}
+#v2 header > div:first-child > div:first-child > span{display:block!important;height:26px!important}
+#v2 header > div:first-child > div:first-child svg{width:24px!important;height:24px!important}
+#v2 header > div:first-child > div:first-child a > span{font-size:10.5px!important;letter-spacing:.12em!important}
+#v2 header > div:first-child > div:last-child{flex:1 1 100%!important;justify-content:flex-end!important;gap:6px!important;padding:6px 0}
+}
+@media (max-width:360px){#v2 header > div:first-child > div:first-child a > span{font-size:9.5px!important;letter-spacing:.1em!important}#v2 header > div:first-child > div:first-child svg{width:20px!important;height:20px!important}}
 /* variation switch (prototype only) */
 .v2-switch{position:fixed;left:16px;bottom:72px;z-index:95;display:flex;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 6px 24px rgba(19,36,59,.22);font:600 12.5px 'Hanken Grotesk',sans-serif}
 .v2-switch a{padding:9px 14px;border-radius:999px;color:#13243b}.v2-switch a[aria-current]{background:#13243b;color:#fff}
@@ -189,7 +200,6 @@ body.hdr-center #v2 header nav{justify-content:center!important;gap:clamp(18px,2
       <a href="#inquire" style="background:#8c1d2f;color:#fff;padding:11px 20px;border-radius:999px" class="v2h2">Inquire</a><button class="tool v2burger" type="button" aria-label="Menu" data-open-drawer><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
-  <nav class="msisters" aria-label="Our brands"><a href="bathemp-v2.html" aria-current="page"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"/><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"/></svg><b>Bath<small>Emporium</small></b></a><a href="castle-v2.html"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"/></svg><b>Castle<small>Kitchens</small></b></a><a href="ck-appliances.html?live=%2Fappliances%2F"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="6.5" y="5" width="27" height="30" rx="1"/><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"/><rect x="11" y="16.5" width="18" height="13.5"/></svg><b>Castle<small>Appliances</small></b></a></nav>
   <nav style="display:flex;justify-content:space-between;gap:clamp(10px,1.6vw,28px);padding:11px clamp(20px,3.4vw,40px);border-top:1px solid #eee9e1;font-size:clamp(12.5px,1.4vw,14px);font-weight:500;white-space:nowrap;overflow-x:auto;scrollbar-width:none"><a href="be-shop.html?live=%2Fbathroom-products-categories%2F" aria-haspopup="true" data-menu="bath" style="display:flex;align-items:center;gap:6px">Bathroom<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="be-shop.html?live=%2Fkitchen-products-categories%2F" aria-haspopup="true" data-menu="kitchen" style="display:flex;align-items:center;gap:6px">Kitchen<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="be-service.html?live=%2Fdesign-services%2F" aria-haspopup="true" data-menu="services" style="display:flex;align-items:center;gap:6px">Services<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="be-brands.html?live=%2Four-brands%2F" data-close-menu>Brands</a><a href="be-experience.html?live=%2Fexperience-centre%2F">Experience Centre</a><a href="be-blog.html?live=%2Fblog%2F">Blog</a><a href="be-contact.html?live=%2Fcontact%2F">Contact</a><a href="be-category.html?live=%2Fproduct-category%2Fsale-items%2F" style="color:#8c1d2f;font-weight:600">Sale</a><a href="be-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F" style="color:#8c1d2f;font-weight:600">Display clearance</a></nav>
   <div data-mega hidden data-close-menu style="position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid #eee9e1;border-bottom:1px solid #e7e2da;box-shadow:0 30px 60px -20px rgba(19,36,59,.25);padding:40px clamp(20px,3.4vw,40px) 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:48px;max-height:calc(100vh - 140px);overflow:auto">
       <div data-mega-cols style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:32px 36px;align-content:start"></div>

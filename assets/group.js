@@ -161,7 +161,6 @@
         <a class="tool" href="${url('/cart/')}" aria-label="Cart" data-open-cart>${ico.bag}<span class="n" data-cart-n></span></a>
       </div>
     </div>
-    <nav class="msisters" aria-label="Our brands">${brands.map(b => `<a href="${b.href}"${b.id === S.active[0] ? ' aria-current="page"' : ''}>${ico[b.icon]}<b>${b.name}<small>${b.sub}</small></b></a>`).join('')}</nav>
     <form class="searchbar" role="search" hidden action="${S.pre}-search.html"><div class="wrap"><label class="sr" for="q">Search</label><input id="q" name="q" placeholder="Search products, brands or model #" autocomplete="off"><input type="hidden" name="live" value="/?s="><button class="btn light">Search</button></div></form>
   </header>
   <div class="drawer" id="drawer"><div class="bg" data-close></div><div class="panel" role="dialog" aria-label="Menu">
