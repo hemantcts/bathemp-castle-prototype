@@ -396,7 +396,7 @@
     const root = (C.cats || []).find(c => c.n.startsWith('High End'));
     const kids = (C.cats || []).filter(c => c.parent === root?.id && c.count).sort((a, b) => b.count - a.count);
     // room photos for the main categories (big Kohler cards); the rest become a quiet link row
-    const photo = { ranges: 'img/kit-island-1800.webp', refrigerators: 'img/ckh/cat-refrigerators.webp', 'wall-ovens': 'img/ckh/cat-wall-ovens.webp', cooktops: 'img/ckh/cat-cooktops.webp', ventilation: 'img/ckh/cat-ventilation.webp', 'wine-storage': 'img/ckh/cat-wine.webp' };
+    const photo = { ranges: 'img/u/ck-ranges.webp', refrigerators: 'img/u/ck-fridges.webp', 'wall-ovens': 'img/u/ck-ovens.webp', cooktops: 'img/u/ck-cooktops.webp', ventilation: 'img/u/ck-hoods.webp', 'wine-storage': 'img/u/ck-wine.webp' };
     const slug = c => (c.live.match(/appliances\/([^/]+)\//) || [])[1];
     const big = kids.filter(c => photo[slug(c)]), rest = kids.filter(c => !photo[slug(c)]);
     const promos = [['Thermador', '/thermador-promotion/', 'thermador'], ['Miele', '/miele-appliances/', 'miele'], ['Bertazzoni', '/bertazzoni-canada-promotion/', 'bertazzoni'], ['Viking', '/viking-range-canada-promotion/', 'viking'], ['Monogram', '/monogram-promotion-deals/'], ['JennAir', '/jennair-canada-promotions/']];
