@@ -24,3 +24,8 @@ ck-cooktops: https://images.unsplash.com/photo-1721824293172-b8f0a400f882
 ck-fridges: https://images.unsplash.com/photo-1682888818589-404faaa4dbc9
 ck-hoods: https://images.unsplash.com/photo-1776395159816-ef1cc372552b
 ck-wine: https://images.unsplash.com/photo-1778731660348-949795fa92dc
+hero-marble-gold-bath: https://images.unsplash.com/photo-1721523262910-c438933f673f
+hero-white-marble-bath: https://images.unsplash.com/photo-1700074817217-65c4191d5f9c
+hero-marble-island: https://images.unsplash.com/photo-1721523258809-fd1b908715dd
+hero-marble-oak-kitchen: https://images.unsplash.com/photo-1721523257374-5f1f7005a011
+hero-marble-flowers-kitchen: https://images.unsplash.com/photo-1721523259145-6ae9bcf6d460
