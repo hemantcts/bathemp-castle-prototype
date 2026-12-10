@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Castle Kitchens — Homepage prototype, variation 2</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="img/ck-favicon-192.png" sizes="192x192"><link rel="icon" href="img/ck-favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/ck-favicon-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/group.css"><link rel="stylesheet" href="assets/pages.css"><link rel="stylesheet" href="assets/kohler.css"><link rel="stylesheet" href="assets/theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#f7f4ef;color:#13243b;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#13243b;text-decoration:none}
+a:hover{color:var(--accent,#8c1d2f)}
+::selection{background:#13243b;color:#f7f4ef}
+#v2 .v2fl:hover{color:#fff!important}
+</style>
+<style>
+#v2 .v2h1:hover{background:#a32437 !important}
+#v2 .v2h2:hover{background:#a32437 !important;color:#fff !important}
+#v2 .v2h3:hover{background:#8c1d2f !important;color:#fff !important}
+#v2 .v2h4:hover{background:#fff !important;color:#13243b !important}
+#v2 .v2h5:hover{color:#fff !important;background:rgba(12,18,28,.66) !important}
+#v2 .v2h6:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h7:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h8:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h9:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h10:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h11:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h12:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h13:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h14:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h15:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h16:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h17:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h18:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h19:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h20:hover{transform:scale(1.05) !important}
+#v2 .v2h21:hover{transform:scale(1.05) !important}
+#v2 .v2h22:hover{transform:scale(1.05) !important}
+#v2 .v2h23:hover{transform:scale(1.05) !important}
+#v2 .v2h24:hover{transform:scale(1.05) !important}
+#v2 .v2h25:hover{transform:scale(1.05) !important}
+#v2 .v2h26:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h27:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h28:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h29:hover{background:var(--accent) !important;color:#fff !important}
+#v2 .v2h30:hover{transform:scale(1.06) !important}
+#v2 .v2h31:hover{transform:scale(1.06) !important}
+#v2 .v2h32:hover{transform:scale(1.06) !important}
+#v2 .v2h33:hover{transform:scale(1.06) !important}
+#v2 .v2h34:hover{transform:scale(1.06) !important}
+#v2 .v2h35:hover{transform:scale(1.06) !important}
+#v2 .v2h36:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h37:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h38:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h39:hover{background:#c9b9a6 !important}
+#v2 .v2h40:hover{color:#fff !important}
+#v2 .v2h41:hover{color:#fff !important}
+#v2 .v2h42:hover{color:#fff !important}
+#v2 .v2h43:hover{color:#fff !important}
+#v2 .v2h44:hover{color:#fff !important}
+#v2 .v2h45:hover{color:#fff !important}
+#v2 .v2h46:hover{color:#fff !important}
+#v2 .v2h47:hover{color:#fff !important}
+#v2 .v2h48:hover{color:#fff !important}
+#v2 .v2h49:hover{color:#fff !important}
+#v2 .v2h50:hover{color:#fff !important}
+#v2 .v2h51:hover{color:#fff !important}
+#v2 .v2h52:hover{color:#fff !important}
+#v2 .v2h53:hover{color:#fff !important}
+#v2 .v2h54:hover{color:#fff !important}
+#v2 .v2step{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease}
+#v2 .v2step:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(19,36,59,.3)}
+#v2 .v2step:hover .v2arrow{transform:translateX(5px)}
+#v2 .v2arrow{display:inline-block;transition:transform .35s}
+#v2 .v2g:hover{box-shadow:0 10px 30px -12px rgba(19,36,59,.35)}
+@media (max-width:900px){#v2 .v2grid3{grid-template-columns:1fr!important}}
+[data-intro-door],[data-intro-seam]{pointer-events:none}
+#v2 [hidden]{display:none!important}
+@media (max-width:820px){#v2 header>div:first-child>div:first-child>a:not(:first-child),#v2 header>div:first-child>div:first-child>span,#v2 header .tool.hide-sm,#v2 header .v2cur{display:none!important}}
+#v2 h1,#v2 h2,#v2 h3{font-family:var(--display)!important;font-weight:var(--display-w)!important;text-transform:none!important}
+#v2 h1{letter-spacing:-.025em!important}#v2 h2{letter-spacing:-.015em!important}
+#v2 header .tool{width:40px;height:40px}#v2 header .tool svg{width:21px;height:21px}
+#v2 .v2cur{display:flex;border:1px solid #d9d2c6;border-radius:999px;overflow:hidden;margin-left:4px}#v2 .v2cur button{padding:6px 10px;font:600 11.5px 'Hanken Grotesk',sans-serif;color:#13243b;background:none;border:0;cursor:pointer}#v2 .v2cur button[aria-pressed=true]{background:#13243b;color:#fff}
+#v2 header .searchbar{border-top:1px solid #eee9e1;background:#fff}#v2 header .searchbar .wrap{display:flex;gap:12px;padding:14px clamp(20px,3.4vw,40px);max-width:none}#v2 header .searchbar input{flex:1;border:1px solid #d9d2c6;border-radius:999px;padding:12px 18px;font:400 16px 'Hanken Grotesk',sans-serif}
+#v2 header .searchbar .btn{border-radius:999px;background:#13243b;color:#fff;border:0;padding:0 22px;height:auto}
+body.hdr-center #v2 header>div:first-child{display:grid!important;grid-template-columns:1fr auto 1fr}
+body.hdr-center #v2 header>div:first-child>div:first-child{grid-column:2;justify-content:center}
+body.hdr-center #v2 header>div:first-child>div:last-child{grid-column:3;justify-self:end}
+body.hdr-center #v2 header nav{justify-content:center!important;gap:clamp(18px,2.4vw,40px)!important}
+/* variation switch (prototype only) */
+.v2-switch{position:fixed;left:16px;bottom:72px;z-index:95;display:flex;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 6px 24px rgba(19,36,59,.22);font:600 12.5px 'Hanken Grotesk',sans-serif}
+.v2-switch a{padding:9px 14px;border-radius:999px;color:#13243b}.v2-switch a[aria-current]{background:#13243b;color:#fff}
+#v2 [data-mega-cols] a{font-family:var(--display);font-weight:var(--display-w);font-size:16.5px;line-height:1.3;color:#13243b}#v2 [data-mega-cols] a:hover{color:#8c1d2f}
+@media (max-width:900px){#v2 [data-hero-scene] h1{font-size:34px!important}#v2 #collections>div:last-child,#v2 #trust>div:last-child{grid-template-columns:1fr 1fr!important}#v2 #inquire>div:first-child,#v2 #projects>div:last-child{grid-template-columns:1fr!important}#v2 #instagram>div:last-child{grid-template-columns:repeat(3,1fr)!important}#v2 [data-hero-scene] a[href="#trust"]{display:none!important}#v2 section{padding-left:20px!important;padding-right:20px!important}}
+</style>
+</head>
+<body data-v2 data-live="/">
+<div id="v2" style="--accent:#8c1d2f;--display:'Hanken Grotesk',sans-serif;--display-w:400;overflow-x:clip">
+
+  <div data-intro hidden style="position:fixed;inset:0;z-index:200;perspective:1800px;overflow:hidden">
+    <div data-intro-door="l" style="position:absolute;top:0;bottom:0;left:0;width:50%;background:#13243b;transform-origin:left center;backface-visibility:hidden;will-change:transform;box-shadow:inset -1px 0 0 rgba(255,255,255,0)">
+      <div data-intro-panel style="position:absolute;inset:clamp(18px,3.2vw,44px);right:clamp(40px,6vw,84px);border:1px solid rgba(201,185,166,.28);opacity:0"><div style="position:absolute;inset:clamp(10px,1.4vw,18px);border:1px solid rgba(201,185,166,.14)"></div></div>
+      <div data-intro-handle style="position:absolute;top:50%;right:clamp(14px,2vw,26px);width:5px;height:clamp(90px,18vh,170px);margin-top:calc(clamp(90px,18vh,170px) / -2);border-radius:3px;background:linear-gradient(180deg,#e2d5c3,#c9b9a6 45%,#9f8d76);opacity:0"></div>
+    </div>
+    <div data-intro-door="r" style="position:absolute;top:0;bottom:0;right:0;width:50%;background:#13243b;transform-origin:right center;backface-visibility:hidden;will-change:transform;box-shadow:inset 1px 0 0 rgba(255,255,255,0)">
+      <div data-intro-panel style="position:absolute;inset:clamp(18px,3.2vw,44px);left:clamp(40px,6vw,84px);border:1px solid rgba(201,185,166,.28);opacity:0"><div style="position:absolute;inset:clamp(10px,1.4vw,18px);border:1px solid rgba(201,185,166,.14)"></div></div>
+      <div data-intro-handle style="position:absolute;top:50%;left:clamp(14px,2vw,26px);width:5px;height:clamp(90px,18vh,170px);margin-top:calc(clamp(90px,18vh,170px) / -2);border-radius:3px;background:linear-gradient(180deg,#e2d5c3,#c9b9a6 45%,#9f8d76);opacity:0"></div>
+    </div>
+    <div data-intro-seam style="position:absolute;top:0;bottom:0;left:50%;width:1px;margin-left:-.5px;background:rgba(201,185,166,.5);transform:scaleY(0);transform-origin:center"></div>
+    <div data-intro-center style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(22px,4vh,40px);padding:24px;text-align:center;color:#fff">
+      <div data-intro-logos style="display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,34px);flex-wrap:wrap;opacity:0;transform:translateY(18px);padding:14px 22px"><span style="display:flex;align-items:center;gap:12px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" style="width:clamp(28px,3.4vw,44px);height:clamp(28px,3.4vw,44px);flex:none"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"></path><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"></path></svg><span style="font:500 clamp(11px,1.5vw,18px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;text-align:left">Bath<br>Emporium</span></span><span style="width:1px;height:clamp(30px,4vw,48px);background:rgba(255,255,255,.3);flex:none"></span><span style="display:flex;align-items:center;gap:12px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" style="width:clamp(28px,3.4vw,44px);height:clamp(28px,3.4vw,44px);flex:none"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"></path></svg><span style="font:500 clamp(11px,1.5vw,18px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;text-align:left">Castle<br>Kitchens</span></span><span style="width:1px;height:clamp(30px,4vw,48px);background:rgba(255,255,255,.3);flex:none"></span><span style="display:flex;align-items:center;gap:12px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" style="width:clamp(28px,3.4vw,44px);height:clamp(28px,3.4vw,44px);flex:none"><rect x="6.5" y="5" width="27" height="30" rx="1"></rect><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"></path><rect x="11" y="16.5" width="18" height="13.5"></rect></svg><span style="font:500 clamp(11px,1.5vw,18px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;text-align:left">Castle<br>Appliances</span></span></div>
+      <div data-intro-cta style="display:flex;flex-direction:column;align-items:center;gap:18px;opacity:0;transform:translateY(14px);padding:8px 22px 14px">
+        <p style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(19px,2vw,28px);line-height:1.1;margin:0;color:#f7f4ef">Kitchens built to last a lifetime</p>
+        <button type="button" data-enter style="font:500 15px 'Hanken Grotesk',sans-serif;letter-spacing:.04em;background:#8c1d2f;color:#fff;border:0;padding:17px 34px;border-radius:999px;cursor:pointer" class="v2h1">Enter the showroom →</button>
+        <span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9d1dc">or scroll to enter</span>
+      </div>
+    </div>
+  </div>
+
+
+
+<div style="background:#13243b;color:#f7f4ef;font-size:12.5px;letter-spacing:.04em;padding:9px 40px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap">
+  <span>Authorized dealer · Full manufacturer warranty on every order</span>
+  <span>CAD pricing · Delivery across Ontario · <a href="tel:+19059440060" style="color:#f7f4ef;text-decoration:underline;text-underline-offset:3px">(905) 944-0060</a></span>
+</div>
+
+<header data-close-menu style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #e7e2da">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(20px,3.4vw,40px)">
+    <div style="display:flex;align-items:center;gap:clamp(10px,1.8vw,26px);min-width:0"><a href="bathemp-v2.html" aria-label="Bath Emporium" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#1f5ea8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"></path><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"></path></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Bath<br>Emporium</span></a><span style="width:1px;height:34px;background:#d9d2c6;flex:none"></span><a href="castle-v2.html" aria-label="Castle Kitchens" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#8c1d2f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"></path></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Castle<br>Kitchens</span></a><span style="width:1px;height:34px;background:#d9d2c6;flex:none"></span><a href="ck-appliances.html?live=%2Fappliances%2F" aria-label="Castle Appliances" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#8c1d2f" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><rect x="6.5" y="5" width="27" height="30" rx="1"></rect><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"></path><rect x="11" y="16.5" width="18" height="13.5"></rect></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Castle<br>Appliances</span></a></div>
+    <div style="display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);font-size:14.5px;font-weight:500;white-space:nowrap;flex:none">
+      <button class="tool" type="button" aria-label="Search" data-open-search><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><a class="tool hide-sm" href="ck-account.html?live=%2Fmy-account%2F" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a><a class="tool" href="ck-wishlist.html?live=%2Fwishlist%2F" aria-label="Wishlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg><span class="n" data-wish-n></span></a><a class="tool" href="ck-cart.html?live=%2Fcart%2F" aria-label="Cart" data-open-cart><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="n" data-cart-n></span></a>
+      <a href="#inquire" style="background:#8c1d2f;color:#fff;padding:11px 20px;border-radius:999px" class="v2h2">Inquire</a>
+    </div>
+  </div>
+  <nav style="display:flex;justify-content:space-between;gap:clamp(10px,1.6vw,28px);padding:11px clamp(20px,3.4vw,40px);border-top:1px solid #eee9e1;font-size:clamp(12.5px,1.4vw,14px);font-weight:500;white-space:nowrap;overflow-x:auto;scrollbar-width:none"><a href="ck-projects.html?live=%2Fprojects%2F" aria-haspopup="true" data-menu="kitchens" style="display:flex;align-items:center;gap:6px">Custom kitchens<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="ck-appliances.html?live=%2Fappliances%2F" aria-haspopup="true" data-menu="appliances" style="display:flex;align-items:center;gap:6px">Appliances<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F" aria-haspopup="true" data-menu="outdoor" style="display:flex;align-items:center;gap:6px">Outdoor living<svg viewBox="0 0 10 6" style="width:9px;height:6px" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"></path></svg></a><a href="ck-projects.html?live=%2Fprojects%2F" data-close-menu>Projects</a><a href="ck-brands.html?live=%2Four-brands%2F">Brands</a><a href="ck-experience.html?live=%2Fexperience-centre%2F">Experience Centre</a><a href="ck-contact.html?live=%2Fcontact%2F">Contact</a><a href="ck-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F" style="color:#8c1d2f;font-weight:600">Display clearance</a></nav>
+  <div data-mega hidden data-close-menu style="position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid #eee9e1;border-bottom:1px solid #e7e2da;box-shadow:0 30px 60px -20px rgba(19,36,59,.25);padding:40px clamp(20px,3.4vw,40px) 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:48px;max-height:calc(100vh - 140px);overflow:auto">
+      <div data-mega-cols style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:32px 36px;align-content:start"></div>
+      <a href="#" data-mega-feat style="display:block;position:relative;border-radius:14px;overflow:hidden;min-height:280px;background:#13243b">
+        <span data-mega-img style="position:absolute;inset:0;background-size:cover;background-position:center"></span>
+        <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,0) 45%,rgba(12,18,28,.78) 100%)"></span>
+        <span style="position:absolute;left:22px;right:22px;bottom:20px;color:#fff;font-family:var(--display);font-weight:var(--display-w);font-size:28px;line-height:1.1"><span data-mega-label></span> →</span>
+      </a>
+    </div>
+
+</header>
+
+<section id="top" data-hero-scene style="height:170vh;position:relative">
+  <div style="position:sticky;top:104px;height:calc(100vh - 104px);overflow:hidden">
+    <div data-hero-media style="position:absolute;inset:0;clip-path:inset(16px 40px 24px round 22px);will-change:clip-path;background:#13243b">
+      <video data-hero-video autoplay muted loop playsinline poster="img/castle-video-poster.webp" src="video/castle-kitchens.mp4" style="width:100%;height:100%;object-fit:cover;display:block"></video>
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,.1) 0%,rgba(12,18,28,.05) 35%,rgba(12,18,28,.82) 100%),linear-gradient(90deg,rgba(12,18,28,.45) 0%,rgba(12,18,28,0) 60%)"></div>
+      <div style="position:absolute;left:clamp(64px,6.5vw,110px);right:clamp(64px,6.5vw,110px);bottom:clamp(52px,8vh,92px);color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(20px,3vw,48px)">
+        <div style="max-width:640px;min-width:0;flex:1;display:flex;flex-direction:column;gap:clamp(12px,2.4vh,22px)">
+          <div style="font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#fff">Castle Kitchens · Castle Appliances</div>
+          <h1 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(30px,min(5vw,9vh),76px);line-height:1.04;letter-spacing:-.025em;margin:0;color:#fff;text-wrap:balance">Kitchens built to <em>last a lifetime.</em></h1>
+          <p style="font-size:clamp(16px,1.3vw,18.5px);line-height:1.55;margin:0;color:#fff;max-width:46ch;text-wrap:pretty">Custom cabinetry from our own factory and the world's finest appliances, designed together in one Markham showroom.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:6px">
+            <a href="#collections" style="background:#fff;color:#13243b;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px" class="v2h3">Browse kitchens</a>
+            <a href="#showroom" style="border:1px solid #fff;color:#fff;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px" class="v2h4">Book a showroom visit</a>
+          </div>
+        </div>
+        <a href="#trust" style="display:flex;flex-direction:column;gap:16px;color:#fff;background:rgba(12,18,28,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:clamp(14px,1.8vw,22px) clamp(16px,2vw,26px);flex:none;max-width:42%" class="v2h5">
+          <span style="display:flex;align-items:center;gap:14px">
+            <span style="font-family:var(--display);font-weight:var(--display-w);font-size:38px;line-height:1">4.3</span>
+            <span style="display:flex;flex-direction:column;gap:4px;font-size:13.5px"><span style="color:#e5b453;letter-spacing:.14em;font-size:15px">★★★★★</span>400 Google reviews</span>
+          </span>
+          <span style="border-top:1px solid rgba(255,255,255,.22);padding-top:14px;font-size:13.5px;line-height:1.6">5 Shields Court, Unit 100, Markham<br>Open 7 days · Mon–Fri 9–7</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="brands" style="padding:56px 0 60px;background:#fff;border-bottom:1px solid #e7e2da;overflow:hidden">
+  <div style="padding:0 40px 30px;display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap"><span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600">Authorized dealer for</span><a href="ck-brands.html?live=%2Four-brands%2F" style="font-size:14px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px">All brands →</a></div>
+  <div data-marquee style="display:flex;align-items:center;gap:clamp(48px,6vw,96px);padding-left:40px;will-change:transform;width:max-content">
+    <a href="ck-brand.html?live=%2Fbrand%2Fthermador%2F" aria-label="Thermador" style="flex:none;display:block"><img alt="Thermador" src="img/logos/thermador.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fgaggenau%2F" aria-label="Gaggenau" style="flex:none;display:block"><img alt="Gaggenau" src="img/logos/gaggenau.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fmiele%2F" aria-label="Miele" style="flex:none;display:block"><img alt="Miele" src="img/logos/miele.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fbertazzoni%2F" aria-label="Bertazzoni" style="flex:none;display:block"><img alt="Bertazzoni" src="img/logos/bertazzoni.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fliebherr%2F" aria-label="Liebherr" style="flex:none;display:block"><img alt="Liebherr" src="img/logos/liebherr.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fviking%2F" aria-label="Viking" style="flex:none;display:block"><img alt="Viking" src="img/logos/viking.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+    <a href="ck-brand.html?live=%2Fbrand%2Fhestan%2F" aria-label="Hestan" style="flex:none;display:block"><img alt="Hestan" src="img/logos/hestan.webp" style="height:46px;width:auto;display:block;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);opacity:.9" class="v2h6"></a>
+  </div>
+</section>
+
+<section id="collections" style="padding:120px 40px 60px">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:56px">
+    <div>
+      <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px">Made in our own factory</div>
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">Browse by <em style="color:var(--accent)">style</em></h2>
+    </div>
+    <a href="ck-projects.html?live=%2Fprojects%2F" style="font-size:14.5px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px">View all projects →</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);align-items:start">
+    <a data-reveal href="ck-gallery.html?live=%2Fmodern-kitchens%2F" style="display:block;position:relative;aspect-ratio:3/4.3;border-radius:18px;overflow:hidden;background:#13243b;color:#fff;margin-top:0">
+      <img data-parallax="0.1" alt="Modern" src="img/u/ck-modern.webp" style="position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;display:block">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,0) 40%,rgba(12,18,28,.82) 100%)"></span>
+      <span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:.16em;color:#fff">01</span>
+      <span style="position:absolute;left:clamp(14px,1.6vw,24px);right:clamp(14px,1.6vw,24px);bottom:clamp(16px,1.8vw,26px);display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(17px,1.6vw,23px);line-height:1.15;color:#fff">Modern</span>
+        <span style="font-size:13.5px;font-weight:600;color:#fff">View modern →</span>
+      </span>
+    </a>
+    <a data-reveal href="ck-gallery.html?live=%2Ftransitional-kitchens%2F" style="display:block;position:relative;aspect-ratio:3/4.3;border-radius:18px;overflow:hidden;background:#13243b;color:#fff;margin-top:clamp(24px,4.5vw,64px)">
+      <img data-parallax="0.1" alt="Transitional" src="img/u/ck-transitional.webp" style="position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;display:block">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,0) 40%,rgba(12,18,28,.82) 100%)"></span>
+      <span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:.16em;color:#fff">02</span>
+      <span style="position:absolute;left:clamp(14px,1.6vw,24px);right:clamp(14px,1.6vw,24px);bottom:clamp(16px,1.8vw,26px);display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(17px,1.6vw,23px);line-height:1.15;color:#fff">Transitional</span>
+        <span style="font-size:13.5px;font-weight:600;color:#fff">View transitional →</span>
+      </span>
+    </a>
+    <a data-reveal href="ck-gallery.html?live=%2Ftraditional-kitchens%2F" style="display:block;position:relative;aspect-ratio:3/4.3;border-radius:18px;overflow:hidden;background:#13243b;color:#fff;margin-top:0">
+      <img data-parallax="0.1" alt="Traditional" src="img/u/ck-traditional.webp" style="position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;display:block">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,0) 40%,rgba(12,18,28,.82) 100%)"></span>
+      <span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:.16em;color:#fff">03</span>
+      <span style="position:absolute;left:clamp(14px,1.6vw,24px);right:clamp(14px,1.6vw,24px);bottom:clamp(16px,1.8vw,26px);display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(17px,1.6vw,23px);line-height:1.15;color:#fff">Traditional</span>
+        <span style="font-size:13.5px;font-weight:600;color:#fff">View traditional →</span>
+      </span>
+    </a>
+    <a data-reveal href="ck-gallery.html?live=%2Fclosets-home-office-home-library%2F" style="display:block;position:relative;aspect-ratio:3/4.3;border-radius:18px;overflow:hidden;background:#13243b;color:#fff;margin-top:clamp(24px,4.5vw,64px)">
+      <img data-parallax="0.1" alt="Closets &amp; more" src="img/u/ck-closet.webp" style="position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;display:block">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,0) 40%,rgba(12,18,28,.82) 100%)"></span>
+      <span style="position:absolute;top:16px;left:18px;font-size:12px;letter-spacing:.16em;color:#fff">04</span>
+      <span style="position:absolute;left:clamp(14px,1.6vw,24px);right:clamp(14px,1.6vw,24px);bottom:clamp(16px,1.8vw,26px);display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(17px,1.6vw,23px);line-height:1.15;color:#fff">Closets &amp; more</span>
+        <span style="font-size:13.5px;font-weight:600;color:#fff">View closets →</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<section id="edit" data-hscroll style="height:260vh;position:relative;margin-top:80px">
+  <div style="position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:36px;background:#ece6dc">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;padding:0 40px;gap:32px">
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">Luxury kitchen <em style="color:var(--accent)">appliances</em></h2>
+      <div style="display:flex;align-items:center;gap:18px;font-size:13.5px;color:#5a6472">
+        <span>Keep scrolling</span>
+        <span style="width:160px;height:2px;background:rgba(19,36,59,.14);display:block"><span data-hscroll-bar style="display:block;height:100%;width:100%;background:#13243b;transform-origin:left;transform:scaleX(.08)"></span></span>
+        <a href="ck-appliances.html?live=%2Fappliances%2F" style="font-weight:600;color:#13243b;border-bottom:1px solid currentColor;padding-bottom:3px">All appliances →</a>
+      </div>
+    </div>
+    <div data-hscroll-track style="display:flex;gap:20px;padding:0 40px;will-change:transform;width:max-content">
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Franges%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Ranges" src="img/u/ck-ranges.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Ranges</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwall-ovens%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Wall ovens" src="img/u/ck-ovens.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Wall ovens</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Fcooktops%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Cooktops" src="img/u/ck-cooktops.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Cooktops</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Refrigerators" src="img/u/ck-fridges.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Refrigerators</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Fventilation%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Ventilation" src="img/u/ck-hoods.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Ventilation</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+      <a href="ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwine-storage%2F" style="width:min(30vw,420px);min-width:240px;flex:none;display:block">
+        <div style="aspect-ratio:4/5;max-height:calc(100vh - 310px);min-height:150px;width:100%;border-radius:16px;overflow:hidden;background:#fff"><img alt="Wine storage" src="img/u/ck-wine.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h20"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(16px,1.45vw,21px);line-height:1.2">Wine storage</span><span style="font-size:14px;font-weight:600;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:2px">Shop →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="three" style="padding:110px 40px 0">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px">
+    <div>
+      <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px">Three in one</div>
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">Three specialists under <em style="color:var(--accent)">one roof</em></h2>
+    </div>
+    <p style="font-size:16px;line-height:1.6;color:#46505c;margin:0;max-width:40ch;text-wrap:pretty">Plan the kitchen, the appliances and the bathroom in a single visit, with one team coordinating all three.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(12px,1.4vw,20px)">
+    <a data-reveal href="ck-service.html?live=%2Fmodern-kitchen-cabinets-toronto%2F" style="display:flex;flex-direction:column;gap:18px;background:#fff;border-radius:18px;padding:clamp(24px,2.6vw,38px);color:#13243b;border:1px solid #e7e2da;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease" class="v2h27">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#8c1d2f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" style="width:44px;height:44px"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"></path></svg>
+      <span style="font:500 15px/1.25 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase">Castle Kitchens</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">Custom cabinetry built in our own factory, from first sketch to installation.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Plan a kitchen →</span>
+    </a>
+    <a data-reveal href="ck-appliances.html?live=%2Fappliances%2F" style="display:flex;flex-direction:column;gap:18px;background:#fff;border-radius:18px;padding:clamp(24px,2.6vw,38px);color:#13243b;border:1px solid #e7e2da;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease" class="v2h28">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#8c1d2f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" style="width:44px;height:44px"><rect x="6.5" y="5" width="27" height="30" rx="1"></rect><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"></path><rect x="11" y="16.5" width="18" height="13.5"></rect></svg>
+      <span style="font:500 15px/1.25 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase">Castle Appliances</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">Thermador, Gaggenau, Miele and Monogram, with display models you can open and use.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Shop appliances →</span>
+    </a>
+    <a data-reveal href="bathemp-v2.html" style="display:flex;flex-direction:column;gap:18px;background:#fff;border-radius:18px;padding:clamp(24px,2.6vw,38px);color:#13243b;border:1px solid #e7e2da;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease" class="v2h26">
+      <svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#1f5ea8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" style="width:44px;height:44px"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"></path><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"></path></svg>
+      <span style="font:500 15px/1.25 'Cinzel',Georgia,serif;letter-spacing:.18em;text-transform:uppercase">Bath Emporium</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">Faucets, tubs, vanities, showers and smart toilets from Riobel, TOTO, Victoria + Albert, BainUltra and more.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Shop bath →</span>
+    </a>
+  </div>
+</section>
+
+<section id="process" style="padding:110px 40px 0">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px">
+    <div><div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px">How it works</div><h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">From idea to <em style="color:var(--accent)">installed</em></h2></div>
+    <p style="font-size:16px;line-height:1.6;color:#46505c;margin:0;max-width:40ch;text-wrap:pretty">Three steps, one team: we stay with you from the first visit to the finished room.</p>
+  </div>
+  <div class="v2grid3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)">
+    <a data-reveal class="v2step" href="ck-about.html?live=%2Four-process%2F" style="display:flex;flex-direction:column;gap:14px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);color:#13243b;border:1px solid #e7e2da">
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(44px,4.6vw,68px);line-height:1;letter-spacing:-.03em;color:var(--accent)">01</span>
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(21px,1.9vw,27px);line-height:1.15;padding-top:6px">Design in 3D</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">Every project is custom designed with the latest 3D software, so you see your kitchen before it is built.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Our process <span class="v2arrow">→</span></span>
+    </a>
+    <a data-reveal class="v2step" href="ck-about.html?live=%2Four-factory%2F" style="display:flex;flex-direction:column;gap:14px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);color:#13243b;border:1px solid #e7e2da">
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(44px,4.6vw,68px);line-height:1;letter-spacing:-.03em;color:var(--accent)">02</span>
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(21px,1.9vw,27px);line-height:1.15;padding-top:6px">Made in our own factory</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">Cabinetry is custom made to your space and specifications, right here in Canada.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Our factory <span class="v2arrow">→</span></span>
+    </a>
+    <a data-reveal class="v2step" href="ck-service.html?live=%2Fkitchen-remodeling-toronto%2F" style="display:flex;flex-direction:column;gap:14px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);color:#13243b;border:1px solid #e7e2da">
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(44px,4.6vw,68px);line-height:1;letter-spacing:-.03em;color:var(--accent)">03</span>
+      <span style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(21px,1.9vw,27px);line-height:1.15;padding-top:6px">Installed by our team</span>
+      <span style="font-size:15px;line-height:1.6;color:#46505c;flex:1;text-wrap:pretty">From planning to installation, our in-house designers and installers handle every step.</span>
+      <span style="font-size:14px;font-weight:600;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px">Kitchen remodeling <span class="v2arrow">→</span></span>
+    </a>
+  </div>
+</section>
+
+
+<section id="trust" style="padding:100px 40px 110px">
+  <div data-reveal style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5a6472;margin-bottom:40px">Why homeowners and designers buy here</div>
+  <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #13243b">
+    <div data-reveal style="padding:32px 28px 0 0;border-right:1px solid rgba(19,36,59,.14)">
+      <div style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(38px,4.4vw,68px);line-height:1;letter-spacing:-.03em"><span data-count="858">858</span></div>
+      <div style="font-size:17px;font-weight:600;padding-top:18px">Products online</div>
+      <p style="font-size:14.5px;line-height:1.55;color:#46505c;margin:8px 0 0;max-width:26ch">Appliances, outdoor kitchens and more, ready to order.</p>
+    </div>
+    <div data-reveal style="padding:32px 28px 0;border-right:1px solid rgba(19,36,59,.14)">
+      <div style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(38px,4.4vw,68px);line-height:1;letter-spacing:-.03em"><span data-count="4.3" data-dec="1">4.3</span><span style="font-size:.38em;color:#b8892d;vertical-align:top;margin-left:6px">★</span></div>
+      <div style="font-size:17px;font-weight:600;padding-top:18px">From 400 Google reviews</div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bath+Emporium+Castle+Kitchens+%26+Appliance+Markham" target="_blank" rel="noopener" style="display:inline-block;font-size:14.5px;margin-top:8px;border-bottom:1px solid currentColor;padding-bottom:2px">Read them on Google →</a>
+    </div>
+    <div data-reveal style="padding:32px 28px 0;border-right:1px solid rgba(19,36,59,.14)">
+      <div style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(38px,4.4vw,68px);line-height:1;letter-spacing:-.03em"><span data-count="49">49</span></div>
+      <div style="font-size:17px;font-weight:600;padding-top:18px">Appliance and kitchen brands</div>
+      <p style="font-size:14.5px;line-height:1.55;color:#46505c;margin:8px 0 0;max-width:26ch">Every product comes with the full manufacturer warranty.</p>
+    </div>
+    <div data-reveal style="padding:32px 0 0 28px">
+      <div style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(38px,4.4vw,68px);line-height:1;letter-spacing:-.03em"><span data-count="7">7</span></div>
+      <div style="font-size:17px;font-weight:600;padding-top:18px">Days a week</div>
+      <p style="font-size:14.5px;line-height:1.55;color:#46505c;margin:8px 0 0;max-width:26ch">The showroom is open daily, with working showers, smart toilets and ovens to try.</p>
+    </div>
+  </div>
+</section>
+
+<section id="showroom" style="padding:0 40px 120px">
+  <div style="position:relative;border-radius:24px;overflow:hidden;min-height:min(86vh,820px);background:#13243b;display:flex;align-items:flex-end">
+    <img data-parallax="0.14" alt="Castle Kitchens showroom at 5 Shields Court, Markham" src="img/store-castle-1800.webp" style="position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover;display:block">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,18,28,.7) 0%,rgba(12,18,28,.1) 60%)"></div>
+    <div data-reveal style="position:relative;width:100%;padding:56px;color:#f7f4ef;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap">
+      <div style="max-width:560px">
+        <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px">The Experience Centre</div>
+        <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.3vw,50px);line-height:1.08;letter-spacing:-.015em;margin:0 0 20px">Bring your plans. Or just your ideas.</h2>
+        <p style="font-size:17px;line-height:1.55;margin:0">Meet our kitchen designers, see the appliances in working displays, and leave with a plan for your new kitchen.</p>
+      </div>
+      <div style="background:#f7f4ef;color:#13243b;border-radius:18px;padding:26px 28px;width:340px;max-width:100%;display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;justify-content:space-between;font-size:14.5px;gap:16px"><span style="color:#5a6472">Mon–Fri</span><span>9 am – 7 pm</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:14.5px;gap:16px;border-top:1px solid rgba(19,36,59,.12);padding-top:14px"><span style="color:#5a6472">Saturday</span><span>9 am – 5 pm</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:14.5px;gap:16px;border-top:1px solid rgba(19,36,59,.12);padding-top:14px"><span style="color:#5a6472">Sunday</span><span>12 pm – 5 pm</span></div>
+        <a href="#inquire" style="background:#13243b;color:#f7f4ef;text-align:center;padding:15px;border-radius:999px;font-weight:500;font-size:15px;margin-top:4px" class="v2h29">Book a showroom visit</a>
+        <a href="ck-showroom.html?live=%2Fkitchen-showroom-toronto%2F" style="text-align:center;font-size:14px">5 Shields Court, Unit 100, Markham →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="padding:0 40px 130px">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px">
+    <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">Recent <em style="color:var(--accent)">projects</em></h2>
+    <a href="ck-projects.html?live=%2Fprojects%2F" style="font-size:14.5px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px">View all projects →</a>
+  </div>
+  <div style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px">
+    <a data-reveal href="ck-project.html?live=%2Fproject-mcvean%2F" style="display:block;grid-row:span 2">
+      <div style="height:100%;min-height:560px;border-radius:18px;overflow:hidden;background:#e4ddd0"><img data-parallax="0.08" alt="McVean Manor" src="img/ckh/p-mcvean.webp" style="width:100%;height:116%;object-fit:cover;display:block;margin-top:-8%"></div>
+      <div style="display:flex;justify-content:space-between;padding-top:16px;font-size:15px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:20px">McVean Manor</span><span style="color:#5a6472">Kitchen &amp; bathroom</span></div>
+    </a>
+    <a data-reveal href="ck-project.html?live=%2Flakeside-kitchen-project%2F" style="display:block">
+      <div style="aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#e4ddd0"><img alt="Lakeside kitchen" src="img/ckh/p-lakeside.webp" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+      <div style="display:flex;justify-content:space-between;padding-top:16px;font-size:15px;gap:16px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:20px">Lakeside kitchen</span><span style="color:#5a6472">Modern white &amp; hickory</span></div>
+    </a>
+    <a data-reveal href="ck-project.html?live=%2Fgranite-ridge-kitchen-bathroom-project%2F" style="display:block">
+      <div style="aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#e4ddd0"><img alt="Granite Ridge" src="img/ckh/p-granite.webp" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+      <div style="display:flex;justify-content:space-between;padding-top:16px;font-size:15px;gap:16px"><span style="font-family:var(--display);font-weight:var(--display-w);font-size:20px">Granite Ridge</span><span style="color:#5a6472">Kitchen · Monogram appliances</span></div>
+    </a>
+  </div>
+</section>
+
+<section id="reviews" style="padding:0 40px 130px">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px">
+    <div>
+      <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px">Client reviews</div>
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">What our clients <em style="color:var(--accent)">say</em></h2>
+      <a class="v2g" href="https://www.google.com/maps/search/?api=1&amp;query=Bath+Emporium+Castle+Kitchens+%26+Appliance+Markham" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:11px 18px;background:#fff;border:1px solid #e7e2da;border-radius:999px;color:#13243b;font-size:14.5px;font-weight:500;transition:box-shadow .3s"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.5z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3a11.5 11.5 0 0 0 10.2 6.3z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5.1c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3c.9-2.7 3.4-4.7 6.4-4.7z"/></svg><b style="font-size:19px;font-weight:600">4.3</b><span aria-hidden="true" style="color:#e5b453;letter-spacing:.12em;font-size:15px">★★★★<span style="background:linear-gradient(90deg,#e5b453 30%,#d9d2c6 30%);-webkit-background-clip:text;background-clip:text;color:transparent">★</span></span><span style="color:#46505c">400 Google reviews</span></a>
+    </div>
+    <a href="ck-testimonials.html?live=%2Ftestimonials%2F" style="font-size:14.5px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px">Read more reviews →</a>
+  </div>
+  <div class="v2grid3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)">
+    <figure data-reveal style="margin:0;display:flex;flex-direction:column;gap:22px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);border:1px solid #e7e2da">
+      <span aria-hidden="true" style="font-family:var(--display);font-size:64px;line-height:.5;color:var(--accent);height:26px">“</span>
+      <blockquote style="margin:0;font-family:var(--display);font-weight:var(--display-w);font-size:clamp(18px,1.55vw,22px);line-height:1.45;color:#13243b;flex:1;text-wrap:pretty">Great knowledge, very friendly professional service. Lots of excellent ideas that work within your budget and taste level. I would highly recommend them.</blockquote>
+      <figcaption style="border-top:1px solid #e7e2da;padding-top:18px;font-size:15px;font-weight:600;color:#13243b">Sandra Mathew<span style="display:block;font-weight:400;font-size:13.5px;color:#5a6472;margin-top:3px">Castle Kitchens client</span></figcaption>
+    </figure>
+    <figure data-reveal style="margin:0;display:flex;flex-direction:column;gap:22px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);border:1px solid #e7e2da">
+      <span aria-hidden="true" style="font-family:var(--display);font-size:64px;line-height:.5;color:var(--accent);height:26px">“</span>
+      <blockquote style="margin:0;font-family:var(--display);font-weight:var(--display-w);font-size:clamp(18px,1.55vw,22px);line-height:1.45;color:#13243b;flex:1;text-wrap:pretty">We hired this company for a total kitchen renovation. The design and attention to details were excellent. Product quality was excellent. Installation was excellent.</blockquote>
+      <figcaption style="border-top:1px solid #e7e2da;padding-top:18px;font-size:15px;font-weight:600;color:#13243b">Deborah Bristow<span style="display:block;font-weight:400;font-size:13.5px;color:#5a6472;margin-top:3px">Castle Kitchens client</span></figcaption>
+    </figure>
+    <figure data-reveal style="margin:0;display:flex;flex-direction:column;gap:22px;background:#fff;border-radius:18px;padding:clamp(26px,2.8vw,40px);border:1px solid #e7e2da">
+      <span aria-hidden="true" style="font-family:var(--display);font-size:64px;line-height:.5;color:var(--accent);height:26px">“</span>
+      <blockquote style="margin:0;font-family:var(--display);font-weight:var(--display-w);font-size:clamp(18px,1.55vw,22px);line-height:1.45;color:#13243b;flex:1;text-wrap:pretty">Jodi was a good listener and really took the time to understand our needs. Without hesitation she came to our house to discuss ideas and to help us optimize the space.</blockquote>
+      <figcaption style="border-top:1px solid #e7e2da;padding-top:18px;font-size:15px;font-weight:600;color:#13243b">Jane Carmen<span style="display:block;font-weight:400;font-size:13.5px;color:#5a6472;margin-top:3px">Castle Kitchens client</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<section id="instagram" style="padding:0 40px 130px">
+  <div data-reveal style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px">
+    <div>
+      <div style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px">@bathempcastlekitchens</div>
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0">Inspiration <em style="color:var(--accent)">lives here</em></h2>
+    </div>
+    <a href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" style="font-size:14.5px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:3px">Follow us on Instagram →</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1vw,14px)">
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig1.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h30"></a>
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig2.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h31"></a>
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig3.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h32"></a>
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig4.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h33"></a>
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig5.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h34"></a>
+    <a data-reveal href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" aria-label="Instagram post (opens Instagram)" style="display:block;aspect-ratio:9/16;border-radius:clamp(8px,1vw,14px);overflow:hidden;background:#e4ddd0"><img alt="" src="img/ig/ig6.webp" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)" class="v2h35"></a>
+  </div>
+</section>
+
+<section id="inquire" style="background:#13243b;color:#f7f4ef;padding:120px 40px 56px">
+  <div style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:72px;align-items:start">
+    <div data-reveal>
+      <h2 style="font-family:var(--display);font-weight:var(--display-w);font-size:clamp(34px,4.2vw,64px);line-height:1.06;letter-spacing:-.025em;margin:0 0 28px">Tell us about <em style="color:#c9b9a6">your room.</em></h2>
+      <p style="font-size:18px;line-height:1.55;margin:0;max-width:44ch;color:#c9d1dc">Send a note and a designer will reply with pricing, availability and next steps. Or call <a href="tel:+19059440060" style="color:#f7f4ef;text-decoration:underline;text-underline-offset:4px">(905) 944-0060</a>.</p>
+    </div>
+    <div data-reveal>
+      <div data-sent hidden style="border:1px solid rgba(247,244,239,.25);border-radius:18px;padding:40px;font-family:var(--display);font-weight:var(--display-w);font-size:34px;line-height:1.15">Thank you. A designer will be in touch shortly.</div>
+        <form data-inquiry style="display:flex;flex-direction:column;gap:22px">
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <button type="button" data-chip aria-pressed="true" style="font:500 14px 'Hanken Grotesk',sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;border:1px solid #f7f4ef;background:#f7f4ef;color:#13243b">Kitchen</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef">Outdoor kitchen</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef">Appliances</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;padding:11px 18px;border-radius:999px;cursor:pointer;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef">Showroom visit</button>
+          </div>
+          <input required placeholder="Name" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.35);color:#f7f4ef;font:400 18px 'Hanken Grotesk',sans-serif;padding:14px 0;outline:none" class="v2h36">
+          <input required type="email" placeholder="Email" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.35);color:#f7f4ef;font:400 18px 'Hanken Grotesk',sans-serif;padding:14px 0;outline:none" class="v2h37">
+          <textarea rows="3" placeholder="What are you planning?" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.35);color:#f7f4ef;font:400 18px 'Hanken Grotesk',sans-serif;padding:14px 0;outline:none;resize:vertical" class="v2h38"></textarea>
+          <button type="submit" style="align-self:flex-start;background:#f7f4ef;color:#13243b;border:0;padding:17px 32px;border-radius:999px;font:500 15px 'Hanken Grotesk',sans-serif;cursor:pointer" class="v2h39">Send inquiry</button>
+        </form>
+    </div>
+  </div>
+  <footer style="margin-top:110px;padding-top:48px;border-top:1px solid rgba(255,255,255,.16)">
+    <div style="display:flex;align-items:center;gap:clamp(14px,2vw,30px);flex-wrap:wrap;margin-bottom:48px"><a href="bathemp-v2.html" aria-label="Bath Emporium" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"></path><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"></path></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Bath<br>Emporium</span></a><span style="width:1px;height:34px;background:rgba(255,255,255,.3);flex:none"></span><a href="castle-v2.html" aria-label="Castle Kitchens" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"></path></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Castle<br>Kitchens</span></a><span style="width:1px;height:34px;background:rgba(255,255,255,.3);flex:none"></span><a href="ck-appliances.html?live=%2Fappliances%2F" aria-label="Castle Appliances" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" style="width:30px;height:30px;flex:none"><rect x="6.5" y="5" width="27" height="30" rx="1"></rect><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"></path><rect x="11" y="16.5" width="18" height="13.5"></rect></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Castle<br>Appliances</span></a></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:40px 32px">
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Kitchens</div><a href="ck-service.html?live=%2Fmodern-kitchen-cabinets-toronto%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Custom kitchens</a><a href="ck-service.html?live=%2Fkitchen-remodeling-toronto%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Kitchen remodeling</a><a href="ck-projects.html?live=%2Fprojects%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Projects</a><a href="ck-about.html?live=%2Four-factory%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Our factory</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Appliances</div><a href="ck-appliances.html?live=%2Fappliances%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">All appliances</a><a href="ck-brands.html?live=%2Four-brands%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Brands</a><a href="ck-promotion.html?live=%2Fspecial-offers-promotions%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Promotions</a><a href="ck-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Display clearance</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Help</div><a href="ck-policy.html?live=%2Fshipping-info%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Delivery</a><a href="ck-policy.html?live=%2Freturns%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Returns</a><a href="ck-account.html?live=%2Fmy-account%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">My account</a><a href="ck-testimonials.html?live=%2Ftestimonials%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Testimonials</a><a href="ck-contact.html?live=%2Fcontact%2F" style="color:#c9d1dc;font-size:14.5px" class="v2fl">Contact</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:14.5px;line-height:1.5;color:#c9d1dc"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Showroom</div><span>5 Shields Court, Unit 100<br>Markham, ON</span><span>Mon–Fri 9–7 · Sat 9–5 · Sun 12–5</span><a href="tel:+19059440060" style="color:#fff">(905) 944-0060</a><a href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" style="color:#c9d1dc" class="v2h54">Instagram @bathempcastlekitchens</a></div>
+    </div>
+    <div style="margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#c9d1dc"><span>© 2026 Bath Emporium · Castle Kitchens · Castle Appliances</span><span>CAD pricing · Delivery within Ontario</span></div>
+  </footer>
+</section>
+</div>
+<nav class="v2-switch" aria-label="Prototype homepage variations"><a href="castle.html">Variation 1</a><a href="castle-v2.html" aria-current="page">Variation 2</a></nav>
+<script>window.V2_MENUS = {"kitchens": {"feat": "Kitchen projects", "href": "ck-projects.html?live=%2Fprojects%2F", "img": "img/kit-aitken-900.webp", "cols": [{"h": "Kitchens", "links": [["Modern kitchen cabinets", "ck-service.html?live=%2Fmodern-kitchen-cabinets-toronto%2F"], ["White kitchen cabinets", "ck-service.html?live=%2Fwhite-kitchen-cabinets%2F"], ["Kitchen remodeling", "ck-service.html?live=%2Fkitchen-remodeling-toronto%2F"], ["Kitchen renovation", "ck-service.html?live=%2Fkitchen-renovation-in-toronto%2F"], ["Storage solutions", "ck-service.html?live=%2Fstorage-solutions%2F"]]}, {"h": "Design & materials", "links": [["Door styles", "ck-materials.html?live=%2Fdoor-styles%2F"], ["Maple", "ck-materials.html?live=%2Fmaple%2F"], ["Painted MDF", "ck-materials.html?live=%2Fmdf%2F"], ["Countertops", "ck-materials.html?live=%2Fkitchen-countertops%2F"], ["Quartz", "ck-materials.html?live=%2Fquartz%2F"], ["Accessories & organizers", "ck-materials.html?live=%2Fkitchen-accessories-and-organizers%2F"]]}, {"h": "Portfolio", "links": [["Modern kitchens", "ck-gallery.html?live=%2Fmodern-kitchens%2F"], ["Transitional kitchens", "ck-gallery.html?live=%2Ftransitional-kitchens%2F"], ["Traditional kitchens", "ck-gallery.html?live=%2Ftraditional-kitchens%2F"], ["Kitchen islands", "ck-gallery.html?live=%2Fkitchen-islands%2F"], ["Closets & home office", "ck-gallery.html?live=%2Fclosets-home-office-home-library%2F"], ["Bars & media centres", "ck-gallery.html?live=%2Fbars-media-centers-fire-places%2F"]]}, {"h": "Who we are", "links": [["Our factory", "ck-about.html?live=%2Four-factory%2F"], ["Our process", "ck-about.html?live=%2Four-process%2F"], ["Our standards", "ck-about.html?live=%2Four-standards%2F"], ["What makes us different", "ck-about.html?live=%2Fwhat-makes-us-different%2F"], ["Testimonials", "ck-testimonials.html?live=%2Ftestimonials%2F"]]}, {"h": "Trades", "links": [["Architects & designers", "ck-about.html?live=%2Fcustom-kitchens-for-architects-and-designers%2F"], ["Multi-housing projects", "ck-about.html?live=%2Fmulti-housing-projects%2F"], ["New dealer", "ck-about.html?live=%2Fnew-dealer%2F"]]}]}, "appliances": {"feat": "All appliances", "href": "ck-appliances.html?live=%2Fappliances%2F", "img": "img/app-oak-900.webp", "cols": [{"h": "Cooking", "links": [["Ranges & stoves", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Franges%2F"], ["Wall ovens", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwall-ovens%2F"], ["Cooktops", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fcooktops%2F"], ["Range tops", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Franges%2Frange-tops%2F"], ["Microwaves", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fmicrowaves%2F"], ["Coffee machines", "ck-category.html?live=%2Fproduct-category%2Fcoffee-machines%2F"]]}, {"h": "Refrigeration", "links": [["Refrigerators", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2F"], ["Built-in refrigerators", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2Fbuilt-in-refrigerators%2F"], ["French door", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2Ffrench-door-refrigerators%2F"], ["Freezers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Ffreezers%2F"], ["Wine storage", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwine-storage%2F"]]}, {"h": "Cleaning & air", "links": [["Dishwashers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fdishwashers%2F"], ["Ventilation", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fventilation%2F"], ["Custom range hoods", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fventilation%2Fcustom-range-hoods%2F"], ["Washers & dryers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwashers-and-dryers%2F"]]}, {"h": "Offers", "links": [["All deals & promotions", "ck-promotion.html?live=%2Fspecial-offers-promotions%2F"], ["Thermador promotion", "ck-promotion.html?live=%2Fthermador-promotion%2F"], ["Miele", "ck-promotion.html?live=%2Fmiele-appliances%2F"], ["Monogram", "ck-promotion.html?live=%2Fmonogram-promotion-deals%2F"], ["Display clearance", "ck-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F"]]}]}, "outdoor": {"feat": "Outdoor kitchens", "href": "ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F", "img": "img/out-kitchen-900.webp", "cols": [{"h": "Outdoor kitchens", "links": [["Outdoor kitchens Toronto", "ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F"], ["Backyard kitchens", "ck-outdoor.html?live=%2Fbackyard-kitchens%2F"], ["Outdoor kitchen cabinets", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Foutdoor-kitchen-cabinets%2F"], ["Outdoor promotions", "ck-outdoor.html?live=%2Foutdoor-kitchens-promotions%2F"]]}, {"h": "Grills & ovens", "links": [["Built-in grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Fbuilt-in-grills%2F"], ["Freestanding grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Ffreestanding-grills%2F"], ["Pellet grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Fpellet-grills%2F"], ["Pizza ovens", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Foutdoor-pizza-ovens%2F"]]}]}};</script>
+<script src="assets/site-castle.js"></script><script src="assets/content-castle.js"></script><script src="assets/templates.js"></script><script src="assets/group.js"></script>
+<script src="assets/v2.js" defer></script>
+</body></html>

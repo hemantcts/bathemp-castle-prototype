@@ -144,7 +144,9 @@
     ? `<li><button aria-expanded="false" aria-controls="mega${i}">${m.label}${ico.down}</button><div class="mega" id="mega${i}"><div class="wrap mgrid" style="--cols:${m.mega.length}"><div class="mcols">${m.mega.map(c => `<div><h4>${c.h}</h4><ul>${c.links.map(([t, u]) => `<li><a href="${url(u)}">${t}</a></li>`).join('')}</ul></div>`).join('')}</div>${m.feat ? `<a class="feat" href="${url(m.feat.u)}"><img src="${m.feat.img}" alt=""><span><small>Explore</small>${m.feat.t} →</span></a>` : ''}</div>
       <div class="mbar"><div class="wrap">${m.feat ? `<a href="${url(m.feat.u)}">View all ${esc(m.label.toLowerCase())} →</a>` : ''}<span>Need help choosing? <a href="${url('/experience-centre/')}">Book a showroom visit</a> · (905) 944-0060</span></div></div></div></li>`
     : `<li><a href="${url(m.u)}"${m.sale ? ' class="sale"' : ''}>${m.label}${m.badge ? `<em class="nbadge" aria-label="up to ${esc(m.badge)}"><small>up to</small> ${esc(m.badge)}</em>` : ''}</a></li>`).join('');
-  $('#hdr').outerHTML = `
+  // V2 homepages (body[data-v2]) keep their own header/footer; they borrow the search bar, drawer, cart, popups and chat
+  const V2 = document.body.hasAttribute('data-v2');
+  const HDR = `
   <div class="util"><div class="wrap"><div class="l"><a href="tel:+19059440060"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(905) 944-0060</a><span class="usep"></span><a href="${url(S.showroomLive)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visit the showroom</a></div><nav class="sisters" aria-label="Our brands">${brands.map(b => `<a href="${b.href}"${S.active.includes(b.id) ? ' aria-current="true"' : ''}>${b.name} ${b.sub}</a>`).join('')}</nav><div class="r">${S.usd ? `<div class="cur" role="group" aria-label="Currency"><button data-cur="CAD">CAD</button><button data-cur="USD">USD</button></div>` : ''}</div></div></div>
   <header class="hdr" id="top">
     <div class="wrap bar">
@@ -166,6 +168,8 @@
     <div class="brandlinks">${brands.map(b => `<a href="${b.href}">${b.name} ${b.sub}</a>`).join('')}</div>
     ${S.menu.map(m => m.mega ? `<details><summary>${m.label}</summary>${m.mega.map(c => `<ul>${c.links.map(([t, u]) => `<li><a href="${url(u)}">${t}</a></li>`).join('')}</ul>`).join('')}</details>` : `<a class="lnk" href="${url(m.u)}">${m.label}${m.badge ? `<em class="nbadge"><small>up to</small> ${esc(m.badge)}</em>` : ''}</a>`).join('')}
   </div></div>`;
+  if (!V2) $('#hdr').outerHTML = HDR;
+  else { const t = document.createElement('div'); t.innerHTML = HDR; const hd = document.querySelector('#v2 header'), sb = t.querySelector('.searchbar'); if (hd && sb) hd.append(sb); document.body.append(t.querySelector('#drawer')); }
 
   $$('.nav>.wrap>ul>li').forEach(li => {
     const b = $('button', li); if (!b) return;
@@ -174,11 +178,11 @@
     li.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => set(false), 160); });
     b.addEventListener('click', () => set(!li.classList.contains('open')));
   });
-  const hdr = $('.hdr'); addEventListener('scroll', () => hdr.classList.toggle('stuck', scrollY > 40), { passive: true });
+  const hdr = $('.hdr'); if (hdr) addEventListener('scroll', () => hdr.classList.toggle('stuck', scrollY > 40), { passive: true });
   const drawer = $('#drawer');
 
   /* ---------- footer ---------- */
-  $('#ftr').outerHTML = `<footer class="ftr"><div class="wrap">
+  if ($('#ftr')) $('#ftr').outerHTML = `<footer class="ftr"><div class="wrap">
     <div class="top">
       <div class="news"><h4>Stay inspired</h4><p>New collections, showroom events and offers from Bath Emporium, Castle Kitchens and Castle Appliances.</p><form onsubmit="event.preventDefault();G.toast('Thanks for signing up (prototype: nothing was sent)')"><label class="sr" for="nl">Email</label><input id="nl" type="email" placeholder="Your email address"><button>Sign up</button></form></div>
       ${S.footer.map(c => `<div><h4>${c.h}</h4><ul>${c.links.map(([t, u]) => `<li><a href="${url(u)}">${t}</a></li>`).join('')}</ul></div>`).join('')}
