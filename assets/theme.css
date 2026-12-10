@@ -281,3 +281,7 @@ body[data-page=home] .tile:hover span svg{transform:translateX(6px)}
 .sh>div:first-child p:has(.grating){flex-basis:100%;margin:0}
 .center-sh .grating{margin-left:auto;margin-right:auto}
 body[data-page=home] .sec.reviews{background:var(--ivory)!important}
+
+/* prototype: homepage variation switch (sits above the 'Prototype pages' button) */
+.v2-switch{position:fixed;left:16px;bottom:72px;z-index:95;display:flex;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 6px 24px rgba(19,36,59,.22);font:600 12.5px var(--body)}
+.v2-switch a{padding:8px 13px;border-radius:999px;color:var(--navy)}.v2-switch a[aria-current]{background:var(--navy);color:#fff}
