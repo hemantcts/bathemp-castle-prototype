@@ -69,7 +69,7 @@ PAGES = {
 }
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">'
 CSS = '<link rel="stylesheet" href="assets/group.css"><link rel="stylesheet" href="assets/pages.css"><link rel="stylesheet" href="assets/kohler.css"><link rel="stylesheet" href="assets/theme.css">'
-def scripts(site): return f'<script src="assets/site-{site}.js"></script><script src="assets/content-{site}.js"></script><script src="assets/templates.js"></script><script src="assets/group.js"></script><script src="assets/pages.js"></script>'
+def scripts(site): return f'<script src="assets/site-{site}.js"></script><script src="assets/content-{site}.js"></script><script src="assets/templates.js"></script><script src="assets/group.js"></script><script src="assets/pages.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script><script src="assets/motion.js" defer></script>'
 
 import json as _j
 for _pre, _site in (('be','bathemp'),('ck','castle')):
