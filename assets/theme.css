@@ -288,3 +288,7 @@ body[data-page=home] .sec.reviews{background:var(--ivory)!important}
 
 /* client review: hide prototype helpers (variation switch, Prototype pages) and the chat placeholder */
 .v2-switch,#tswitch,#chat{display:none!important}
+
+/* phones: the brand strip (and its marquee track) stays inside the screen */
+.brandsec .logos,body .brandsec .logos{min-width:0;max-width:100%;width:100%}
+.brandsec .wrap{min-width:0}

@@ -86,7 +86,8 @@
     if (scene && media) {
       const st = media.parentElement; st.style.top = hh + 'px'; st.style.height = (vh - hh) + 'px';
       const r = scene.getBoundingClientRect(), p = on ? clamp((hh - r.top) / (r.height - (vh - hh)) / 0.7) : 1, k = 1 - p;
-      media.style.clipPath = `inset(${k * 16}px ${k * 40}px ${k * 24}px round ${k * 22}px)`;
+      const side = vw < 700 ? 12 : 40; // narrower frame on phones
+      media.style.clipPath = `inset(${k * 16}px ${k * side}px ${k * 24}px round ${k * 22}px)`;
     }
     const mq = q('[data-marquee]');
     if (mq) { const r = mq.getBoundingClientRect(); mq.style.transform = on ? `translateX(${-clamp((vh - r.top) / (vh + r.height)) * Math.max(0, mq.scrollWidth - vw + 80)}px)` : ''; }
