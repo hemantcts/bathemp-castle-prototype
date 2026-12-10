@@ -187,3 +187,11 @@ body[data-page=home] .igsec{background:var(--ivory)!important}
 body[data-page=home] .igsec .sh{margin-bottom:22px}
 @media (max-width:520px){.bar .tools .tool:nth-child(2),.bar .tools .tool:nth-child(3){display:none}.bar .tools .tool{width:38px}.logo b{font-size:13px!important}.logo svg{width:28px!important;height:28px!important}.bar{column-gap:10px!important}}
 @media (max-width:820px){.promocards{grid-template-columns:repeat(2,minmax(0,1fr))!important}.promocards .pl img{max-width:80%}}
+/* header slider sized like the Bliss homepage: 470px desktop, 456px phone */
+.hero{height:470px!important;min-height:0!important}
+.hero .copy{top:50%;bottom:auto!important;transform:translateY(-50%)}
+.hero h1,.hero h2.h1,.hero .h1x{font-size:clamp(34px,3.5vw,52px)!important;margin:10px 0 12px!important;max-width:16ch}
+.hero p{font-size:17px!important;margin-bottom:22px!important}
+.hero .ctrl{bottom:22px}
+@media (max-width:820px){.hero{height:456px!important}.hero h1,.hero h2.h1,.hero .h1x{font-size:32px!important}.hero p{font-size:15px!important}}
+@media (max-width:820px){.hero .eyebrow::after{display:none}}
