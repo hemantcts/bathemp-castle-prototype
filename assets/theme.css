@@ -222,3 +222,4 @@ body[data-page=home] .tile:hover span svg{transform:translateX(6px)}
 .brandsec .logos.mq{display:flex!important;flex-wrap:nowrap!important;overflow:hidden}
 .mq-track{display:flex;flex:none;min-width:100%;justify-content:space-around}
 .mq-track a{flex:none!important;min-width:170px}
+.split .media,.visit .media{overflow:hidden}

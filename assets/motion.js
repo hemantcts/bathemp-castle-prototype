@@ -6,6 +6,11 @@
   const { gsap } = window; gsap.registerPlugin(window.ScrollTrigger);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const EASE = 'power3.out';
+  // run fn once when el is on screen; nothing is hidden before that, so content can never get stuck invisible
+  const onView = (el, fn) => {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.disconnect(); fn(); } }), { rootMargin: '0px 0px -8% 0px' });
+    io.observe(el);
+  };
 
   // split a heading into words wrapped in masks so they can rise into place
   const splitWords = el => {
@@ -48,32 +53,33 @@
   /* ---------- section titles: words rise, burgundy rule draws ---------- */
   $$('.sh').forEach(sh => {
     const h = sh.querySelector('h2'); if (!h) return;
-    const words = splitWords(h), rule = sh.querySelector('div');
-    const tl = gsap.timeline({ scrollTrigger: { trigger: sh, start: 'top 85%', once: true } });
-    tl.fromTo(words, { yPercent: 110 }, { yPercent: 0, duration: .9, stagger: .05, ease: 'power4.out' })
-      .fromTo(rule, { '--rule': 0 }, { '--rule': 1, duration: .9, ease: 'power2.inOut' }, '-=.5')
-      .fromTo(sh.querySelectorAll('.more, p'), { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: .6, ease: EASE }, '-=.6');
+    const rule = sh.querySelector('div');
+    onView(sh, () => {
+      const words = splitWords(h);
+      gsap.timeline()
+        .from(words, { yPercent: 110, duration: .9, stagger: .05, ease: 'power4.out' })
+        .fromTo(rule, { '--rule': 0 }, { '--rule': 1, duration: .9, ease: 'power2.inOut' }, '-=.5')
+        .from(sh.querySelectorAll('.more, p'), { autoAlpha: 0, y: 10, duration: .6, ease: EASE, clearProps: 'all' }, '-=.6');
+    });
   });
 
   /* ---------- photo cards: image opens from the bottom, card rises; staggered per row ---------- */
   const groups = ['.tiles', '.catrow', '.proj', '.projlist', '.posts', '.onestop', '.cquotes', '.trust', '.igrail', '.cattiles', '.subtiles', '.promocards'];
   groups.forEach(sel => $$(sel).forEach(g => {
     const items = [...g.children]; if (!items.length) return;
-    gsap.set(items, { autoAlpha: 0, y: 40 });
-    const imgs = items.map(i => i.querySelector('img')).filter(Boolean);
-    gsap.set(imgs, { clipPath: 'inset(100% 0 0 0)' });
-    ScrollTrigger.create({ trigger: g, start: 'top 86%', once: true, onEnter: () => {
-      gsap.to(items, { autoAlpha: 1, y: 0, duration: .9, stagger: .09, ease: EASE });
-      gsap.to(imgs, { clipPath: 'inset(0% 0 0 0)', duration: 1.2, stagger: .09, ease: 'power3.inOut' });
-    } });
+    onView(g, () => {
+      gsap.from(items, { autoAlpha: 0, y: 40, duration: .9, stagger: .09, ease: EASE, clearProps: 'opacity,visibility,transform' });
+      const imgs = items.map(i => i.querySelector('img')).filter(Boolean);
+      gsap.fromTo(imgs, { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.2, stagger: .09, ease: 'power3.inOut', clearProps: 'clipPath' });
+    });
   }));
 
   /* ---------- split bands: copy slides in, photo drifts (parallax) ---------- */
-  $$('.split, .visit, .feat-row, .intro').forEach(b => {
-    const img = b.querySelector('.media img, :scope > img, .ytbox img');
+  $$('.split, .visit').forEach(b => {
+    const img = b.querySelector('.media img');
     if (img) gsap.fromTo(img, { yPercent: -6, scale: 1.12 }, { yPercent: 6, scale: 1.12, ease: 'none', scrollTrigger: { trigger: b, start: 'top bottom', end: 'bottom top', scrub: true } });
     const body = b.querySelector('.body') || b.querySelector(':scope > div:not(.media):not(.ytbox)');
-    if (body) gsap.from(body.children, { autoAlpha: 0, x: 30, duration: .8, stagger: .08, ease: EASE, scrollTrigger: { trigger: b, start: 'top 75%', once: true } });
+    if (body) onView(body, () => gsap.from(body.children, { autoAlpha: 0, x: 30, duration: .8, stagger: .08, ease: EASE, clearProps: 'opacity,visibility,transform' }));
   });
 
   /* ---------- featured brands: slow endless marquee (pauses on hover) ---------- */
