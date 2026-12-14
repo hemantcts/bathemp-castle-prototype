@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bath Emporium — Experience Centre prototype, variation 2</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="img/be-favicon-192.png" sizes="192x192"><link rel="icon" href="img/be-favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/be-favicon-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/group.css"><link rel="stylesheet" href="assets/pages.css"><link rel="stylesheet" href="assets/kohler.css"><link rel="stylesheet" href="assets/theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#f7f4ef;color:#13243b;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#13243b;text-decoration:none}
+a:hover{color:var(--accent,#8c1d2f)}
+::selection{background:#13243b;color:#f7f4ef}
+</style>
+<style>
+#v2 .v2h1:hover{background:#a32437 !important}
+#v2 .v2h2:hover{background:#a32437 !important;color:#fff !important}
+#v2 .v2h3:hover{background:#8c1d2f !important;color:#fff !important}
+#v2 .v2h4:hover{background:#fff !important;color:#13243b !important}
+#v2 .v2h5:hover{color:#fff !important;background:rgba(12,18,28,.66) !important}
+#v2 .v2h6:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h7:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h8:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h9:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h10:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h11:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h12:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h13:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h14:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h15:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h16:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h17:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h18:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h19:hover{filter:none !important;opacity:1 !important}
+#v2 .v2h20:hover{transform:scale(1.05) !important}
+#v2 .v2h21:hover{transform:scale(1.05) !important}
+#v2 .v2h22:hover{transform:scale(1.05) !important}
+#v2 .v2h23:hover{transform:scale(1.05) !important}
+#v2 .v2h24:hover{transform:scale(1.05) !important}
+#v2 .v2h25:hover{transform:scale(1.05) !important}
+#v2 .v2h26:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h27:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h28:hover{transform:translateY(-6px) !important;box-shadow:0 24px 50px -24px rgba(19,36,59,.3) !important;color:#13243b !important}
+#v2 .v2h29:hover{background:var(--accent) !important;color:#fff !important}
+#v2 .v2h30:hover{transform:scale(1.06) !important}
+#v2 .v2h31:hover{transform:scale(1.06) !important}
+#v2 .v2h32:hover{transform:scale(1.06) !important}
+#v2 .v2h33:hover{transform:scale(1.06) !important}
+#v2 .v2h34:hover{transform:scale(1.06) !important}
+#v2 .v2h35:hover{transform:scale(1.06) !important}
+#v2 .v2h36:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h37:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h38:focus{border-bottom-color:#c9b9a6 !important}
+#v2 .v2h39:hover{background:#c9b9a6 !important}
+#v2 .v2h40:hover{color:#fff !important}
+#v2 .v2h41:hover{color:#fff !important}
+#v2 .v2h42:hover{color:#fff !important}
+#v2 .v2h43:hover{color:#fff !important}
+#v2 .v2h44:hover{color:#fff !important}
+#v2 .v2h45:hover{color:#fff !important}
+#v2 .v2h46:hover{color:#fff !important}
+#v2 .v2h47:hover{color:#fff !important}
+#v2 .v2h48:hover{color:#fff !important}
+#v2 .v2h49:hover{color:#fff !important}
+#v2 .v2h50:hover{color:#fff !important}
+#v2 .v2h51:hover{color:#fff !important}
+#v2 .v2h52:hover{color:#fff !important}
+#v2 .v2h53:hover{color:#fff !important}
+#v2 .v2h54:hover{color:#fff !important}
+#v2 .v2step{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease}
+#v2 .v2step:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(19,36,59,.3)}
+#v2 .v2step:hover .v2arrow{transform:translateX(5px)}
+#v2 .v2arrow{display:inline-block;transition:transform .35s}
+#v2 .v2g:hover{box-shadow:0 10px 30px -12px rgba(19,36,59,.35)}
+@media (max-width:900px){#v2 .v2grid3{grid-template-columns:1fr!important}}
+[data-intro-door],[data-intro-seam]{pointer-events:none}
+#v2 [hidden]{display:none!important}
+@media (max-width:820px){#v2 header .tool.hide-sm,#v2 header .v2cur{display:none!important}}
+#v2 h1,#v2 h2,#v2 h3{font-family:var(--display)!important;font-weight:var(--display-w)!important;text-transform:none!important}
+#v2 h1{letter-spacing:-.025em!important}#v2 h2{letter-spacing:-.015em!important}
+#v2 header .tool{width:40px;height:40px}#v2 header .tool svg{width:21px;height:21px}
+#v2 .v2cur{display:flex;border:1px solid #d9d2c6;border-radius:999px;overflow:hidden;margin-left:4px}#v2 .v2cur button{padding:6px 10px;font:600 11.5px 'Hanken Grotesk',sans-serif;color:#13243b;background:none;border:0;cursor:pointer}#v2 .v2cur button[aria-pressed=true]{background:#13243b;color:#fff}
+#v2 header .searchbar{border-top:1px solid #eee9e1;background:#fff}#v2 header .searchbar .wrap{display:flex;gap:12px;padding:14px clamp(20px,3.4vw,40px);max-width:none}#v2 header .searchbar input{flex:1;border:1px solid #d9d2c6;border-radius:999px;padding:12px 18px;font:400 16px 'Hanken Grotesk',sans-serif}
+#v2 header .searchbar .btn{border-radius:999px;background:#13243b;color:#fff;border:0;padding:0 22px;height:auto}
+body.hdr-center #v2 header>div:first-child{display:grid!important;grid-template-columns:1fr auto 1fr}
+body.hdr-center #v2 header>div:first-child>div:first-child{grid-column:2;justify-content:center}
+body.hdr-center #v2 header>div:first-child>div:last-child{grid-column:3;justify-self:end}
+body.hdr-center #v2 header nav{justify-content:center!important;gap:clamp(18px,2.4vw,40px)!important}
+@media (max-width:820px){
+#v2 > div[style*="font-size:12.5px"]{justify-content:center!important;padding:8px 16px!important;font-size:12px!important;text-align:center}
+#v2 > div[style*="font-size:12.5px"] > span:first-child{display:none}
+#v2 header > div:first-child{padding:10px 16px!important;gap:10px!important}
+#v2 header .tool[href*="wishlist"]{display:none!important}
+#v2 header a[href="#inquire"]{padding:9px 14px!important;font-size:13.5px}
+#v2 header nav{padding:9px 16px!important;gap:18px!important}
+#v2 [data-hero-media] > div:last-child{left:22px!important;right:22px!important;bottom:26px!important}
+#v2 #edit > div > div:first-child{padding:0 20px!important;flex-wrap:wrap;gap:12px!important}
+#v2 #edit > div > div:first-child > div > span{display:none!important}
+#v2 #edit [data-hscroll-track]{padding:0 20px!important;gap:14px!important}
+#v2 #edit [data-hscroll-track] > a{width:72vw!important;min-width:0!important}
+#v2 #trust > div:last-child > div{padding:24px 14px 18px 0!important;border-right:0!important}
+#v2 #trust > div:last-child > div:nth-child(odd){border-right:1px solid rgba(19,36,59,.14)!important}
+#v2 #trust > div:last-child > div:nth-child(even){padding-left:16px!important}
+#v2 #showroom > div > div[data-reveal]{padding:28px 22px!important}
+#v2 #showroom > div{min-height:0!important}
+#v2 #projects a > div + div{flex-direction:column;gap:4px}
+#v2 #projects > div:last-child > a:first-child > div:first-child{min-height:340px!important}
+#v2 #inquire{padding-top:80px!important}
+#v2 [data-intro-logos]{gap:14px!important}
+}
+#v2 .v2burger{display:none!important}
+@media (max-width:820px){
+#v2 .v2burger{display:grid!important}
+#v2 header nav:not(.msisters){display:none!important}
+#v2 [data-hero-scene]{height:auto!important}
+#v2 [data-hero-scene] > div{position:relative!important;top:0!important;height:auto!important;padding:12px 12px 0}
+#v2 [data-hero-media]{position:relative!important;inset:auto!important;height:min(78svh,640px);min-height:520px;clip-path:inset(0 round 18px)!important;border-radius:18px}
+#v2 [data-hero-media] h1{font-size:clamp(30px,8.6vw,38px)!important}
+#v2 #brands{padding:36px 0 40px!important}
+#v2 #brands > div:first-child{padding:0 20px 22px!important}
+#v2 #brands [data-marquee]{padding-left:20px!important;gap:44px!important}
+#v2 #brands [data-marquee] img{height:34px!important}
+#v2 #collections{padding-top:56px!important;padding-bottom:24px!important}
+#v2 #collections > div:first-child{margin-bottom:28px!important}
+#v2 #collections > div:last-child{gap:10px!important}
+#v2 #collections > div:last-child > a{margin-top:0!important;aspect-ratio:3/4!important;border-radius:14px!important}
+#v2 #edit{height:auto!important;margin-top:24px!important;padding:0!important}
+#v2 #edit > div{position:relative!important;top:0!important;height:auto!important;padding:44px 0 40px!important;gap:24px!important}
+#v2 #edit [data-hscroll-track]{width:auto!important;max-width:100%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;transform:none!important;padding-bottom:6px!important}
+#v2 #edit [data-hscroll-track]::-webkit-scrollbar{display:none}
+#v2 #edit [data-hscroll-track] > a{scroll-snap-align:start;width:74vw!important}
+#v2 #edit [data-hscroll-track] > a > div:first-child{max-height:none!important;aspect-ratio:4/5}
+#v2 #three,#v2 #process{padding-top:64px!important}
+#v2 #three > div:first-child,#v2 #process > div:first-child,#v2 #projects > div:first-child,#v2 #reviews > div:first-child,#v2 #instagram > div:first-child{margin-bottom:28px!important}
+#v2 #trust{padding-top:56px!important;padding-bottom:56px!important}
+#v2 #trust > div:first-child{margin-bottom:24px!important}
+#v2 #showroom,#v2 #projects,#v2 #reviews,#v2 #instagram{padding-bottom:64px!important}
+#v2 #showroom > div > img{top:0!important;height:100%!important}
+#v2 #inquire{padding-top:64px!important;padding-bottom:40px!important}
+#v2 #inquire footer{margin-top:64px!important}
+}
+/* v2 phone logos: row 1 = three logos, row 2 = icons */
+@media (max-width:820px){
+#v2 header > div:first-child{flex-wrap:wrap!important;row-gap:0!important;padding:0 16px!important}
+#v2 header > div:first-child > div:first-child{flex:1 1 100%!important;justify-content:space-between!important;gap:6px!important;padding:12px 0 10px;border-bottom:1px solid #eee9e1}
+#v2 header > div:first-child > div:first-child > a{display:flex!important;gap:7px!important;min-width:0}
+#v2 header > div:first-child > div:first-child > span{display:block!important;height:26px!important}
+#v2 header > div:first-child > div:first-child svg{width:24px!important;height:24px!important}
+#v2 header > div:first-child > div:first-child a > span{font-size:10.5px!important;letter-spacing:.12em!important}
+#v2 header > div:first-child > div:last-child{flex:1 1 100%!important;justify-content:flex-end!important;gap:6px!important;padding:6px 0}
+}
+@media (max-width:360px){#v2 header > div:first-child > div:first-child a > span{font-size:9.5px!important;letter-spacing:.1em!important}#v2 header > div:first-child > div:first-child svg{width:20px!important;height:20px!important}}
+/* variation switch (prototype only) */
+.v2-switch{position:fixed;left:16px;bottom:72px;z-index:95;display:flex;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 6px 24px rgba(19,36,59,.22);font:600 12.5px 'Hanken Grotesk',sans-serif}
+.v2-switch a{padding:9px 14px;border-radius:999px;color:#13243b}.v2-switch a[aria-current]{background:#13243b;color:#fff}
+#v2 [data-mega-cols] a{font-family:var(--display);font-weight:var(--display-w);font-size:16.5px;line-height:1.3;color:#13243b}#v2 [data-mega-cols] a:hover{color:#8c1d2f}
+@media (max-width:900px){#v2 [data-hero-scene] h1{font-size:34px!important}#v2 #collections>div:last-child,#v2 #trust>div:last-child{grid-template-columns:1fr 1fr!important}#v2 #inquire>div:first-child,#v2 #projects>div:last-child{grid-template-columns:1fr!important}#v2 #instagram>div:last-child{grid-template-columns:repeat(3,1fr)!important}#v2 [data-hero-scene] a[href="#trust"]{display:none!important}#v2 section{padding-left:20px!important;padding-right:20px!important}}
+</style>
+<style id="fb1">
+/* client feedback round 1 */
+#v2 .v2top{background:#13243b;color:#e9e4dc;font-size:12.5px;letter-spacing:.02em;padding:8px clamp(20px,3.4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+#v2 .v2top a{color:#f7f4ef}#v2 .v2top .l a{text-decoration:underline;text-underline-offset:3px}
+#v2 .v2top .r{display:flex;align-items:center;gap:12px}#v2 .v2top .sep{opacity:.35}
+#v2 .v2top .lang{display:inline-flex;align-items:center;gap:6px}#v2 .v2top .lang svg{width:14px;height:14px}
+#v2 .v2top .cur{display:inline-flex;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:2px}
+#v2 .v2top .cur button{font:600 11px 'Hanken Grotesk',sans-serif;letter-spacing:.06em;background:none;border:0;color:#e9e4dc;padding:3px 9px;border-radius:999px;cursor:pointer}
+#v2 .v2top .cur button[aria-pressed="true"],#v2 .v2top .cur button.on{background:#f7f4ef;color:#13243b}
+#v2 header nav:not(.msisters){justify-content:center!important;gap:clamp(18px,2.8vw,48px)!important;text-transform:uppercase;letter-spacing:.14em;font-size:12.5px!important;font-weight:500!important}
+#v2 header nav a svg{display:none}
+/* header sits transparent on the hero video; turns white on scroll, hover, focus or when a menu opens */
+#v2 header{transition:background .35s ease,border-color .35s ease}
+#v2 header:not(.v2solid):not(:hover):not(:focus-within){background:transparent!important;border-color:rgba(255,255,255,.16)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#v2 header:not(.v2solid):not(:hover):not(:focus-within) :is(a,button,span):not(.v2h2){color:#fff!important}
+#v2 header:not(.v2solid):not(:hover):not(:focus-within) .tool svg{stroke:#fff!important}
+#v2 header:not(.v2solid):not(:hover):not(:focus-within) nav{border-color:rgba(255,255,255,.16)!important}
+#v2 header:not(.v2solid):not(:hover):not(:focus-within)>div:first-child>div:first-child>span{background:rgba(255,255,255,.35)!important}
+/* Bliss-style mega menu */
+#v2 .v2mega{position:absolute;left:0;right:0;top:100%;background:#fbf9f6;border-top:1px solid #eee9e1;box-shadow:0 30px 60px -20px rgba(19,36,59,.25);max-height:calc(100vh - 150px);overflow:auto}
+#v2 .v2mega [data-mega-cols]{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:40px clamp(20px,3.4vw,40px) 44px}
+#v2 .v2mega .mcol{display:flex;flex-direction:column;gap:13px;padding:0 clamp(16px,2vw,32px);border-left:1px solid #e7e2da}#v2 .v2mega .mcol:first-child{padding-left:0;border-left:0}
+#v2 .v2mega .mh{font-weight:600;font-size:16px;color:#13243b;margin-bottom:6px}
+#v2 .v2mega .mcol a{font-family:'Hanken Grotesk',sans-serif!important;font-size:14.5px!important;letter-spacing:.06em;line-height:1.35!important;color:#46505c!important}#v2 .v2mega .mcol a:hover{color:#8c1d2f!important}
+#v2 .v2mega-all{display:flex;align-items:center;gap:10px;padding:15px clamp(20px,3.4vw,40px);background:#f1ece4;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#13243b!important}
+/* full-width hero video, no scroll animation */
+#v2 #top{position:relative;height:calc(100svh - 34px);min-height:600px;max-height:1000px;background:#13243b;overflow:hidden;color:#fff}
+#v2 #top video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#v2 #top .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,18,28,.62) 0%,rgba(12,18,28,0) 30%,rgba(12,18,28,0) 45%,rgba(12,18,28,.8) 100%),linear-gradient(90deg,rgba(12,18,28,.5) 0%,rgba(12,18,28,0) 65%)}
+#v2 .v2hero-in{position:absolute;left:clamp(20px,6vw,100px);right:clamp(20px,6vw,100px);bottom:clamp(44px,9vh,96px);display:flex;flex-direction:column;gap:26px}
+#v2 .v2slides{display:grid;max-width:780px}
+#v2 .v2slide{grid-area:1/1;display:flex;flex-direction:column;gap:clamp(12px,2.2vh,20px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1),visibility .9s}
+#v2 .v2slide .eye{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+#v2 .v2slide .v2h{font-family:var(--display);font-weight:var(--display-w);font-size:clamp(32px,min(4.6vw,8.4vh),70px);line-height:1.05;letter-spacing:-.025em;margin:0;color:#fff;text-wrap:balance}
+#v2 .v2slide .sub{font-size:clamp(16px,1.25vw,18.5px);line-height:1.55;margin:0;max-width:52ch;text-wrap:pretty}
+#v2 .v2btns{display:flex;gap:12px;flex-wrap:wrap}
+#v2 .v2btns a{padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px}
+#v2 .v2btns .b1{background:#fff;color:#13243b}#v2 .v2btns .b1:hover{background:#8c1d2f;color:#fff}
+#v2 .v2btns .b2{border:1px solid #fff;color:#fff}#v2 .v2btns .b2:hover{background:#fff;color:#13243b}
+#v2 .v2dots{display:flex;gap:8px}#v2 .v2dots button{width:34px;height:3px;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer;border-radius:2px}#v2 .v2dots button[aria-current="true"]{background:#fff}
+/* arch category carousel */
+#v2 #categories{background:#13243b;color:#f7f4ef;padding:96px 0 84px!important}#v2 #categories .wrap{padding:0!important;margin:0!important}
+#v2 #categories .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 40px;margin-bottom:44px}
+#v2 #categories .eye{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9b9a6;font-weight:600;margin-bottom:16px}
+#v2 #categories h2{font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0;color:#fff}#v2 #categories h2 em{color:#e2c9a6}
+#v2 #categories .wrap{position:relative}
+#v2 #categories .arr{position:absolute;top:-88px;right:40px;display:flex;gap:10px}
+#v2 #categories [data-scroll]{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px;cursor:pointer;position:absolute;top:-88px}
+#v2 #categories [data-scroll="-1"]{right:98px}#v2 #categories [data-scroll="1"]{right:40px}
+#v2 #categories [data-scroll]:hover{background:#fff;color:#13243b}
+#v2 .v2arch{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 100px)/6);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 40px;padding:0 40px;scrollbar-width:none}
+#v2 .v2arch::-webkit-scrollbar{display:none}
+#v2 .v2arch a{scroll-snap-align:start;text-align:center;color:#f7f4ef;display:flex;flex-direction:column;gap:6px}
+#v2 .v2arch .im{aspect-ratio:3/4.1;border-radius:999px 999px 0 0;overflow:hidden;background:#1d3150;margin-bottom:12px}
+#v2 .v2arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}#v2 .v2arch a:hover img{transform:scale(1.05)}
+#v2 .v2arch .t{font-size:16px;font-weight:500}#v2 .v2arch .n{font-size:12.5px;color:#a9b4c3}
+/* 2x2 collections */
+#v2 #collections .head{text-align:center;margin:0 auto 52px;max-width:720px}
+#v2 #collections .eye,#v2 .v2sec .eye{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;font-weight:600;margin-bottom:16px}
+#v2 #collections h2,#v2 .v2sec h2{font-family:var(--display);font-weight:var(--display-w);font-size:clamp(28px,3.1vw,46px);line-height:1.1;letter-spacing:-.015em;margin:0}
+#v2 #collections h2 em,#v2 .v2sec h2 em{color:var(--accent)}
+#v2 #collections .head p{font-size:17px;color:#46505c;margin:16px 0 0}
+#v2 div.v2colgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,32px)}
+#v2 .v2colgrid a{display:block;color:#13243b}
+#v2 .v2colgrid .im{aspect-ratio:3/2;border-radius:18px;overflow:hidden;background:#e7e2da}
+#v2 .v2colgrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}#v2 .v2colgrid a:hover img{transform:scale(1.04)}
+#v2 .v2colgrid .cap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:18px}
+#v2 .v2colgrid .cap b{font-family:var(--display);font-weight:var(--display-w);font-size:clamp(19px,1.7vw,26px)}
+#v2 .v2colgrid .cap span{font-size:14px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px;white-space:nowrap}
+/* vision CTA */
+#v2 #vision>div{background:#fff;border:1px solid #e7e2da;border-radius:24px;padding:clamp(32px,5vw,72px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center}
+#v2 #vision p{font-size:16.5px;line-height:1.65;color:#46505c;margin:0 0 16px}
+#v2 .v2btn{display:inline-block;background:#8c1d2f;color:#fff!important;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;margin-top:8px}#v2 .v2btn:hover{background:#13243b}
+/* why choose us */
+#v2 div.v2why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #13243b}
+#v2 .v2why>div{padding:30px 26px 34px;border-right:1px solid rgba(19,36,59,.14);border-bottom:1px solid rgba(19,36,59,.14)}
+#v2 .v2why>div:nth-child(4n){border-right:0}
+#v2 .v2why .k{font-size:12px;letter-spacing:.18em;color:#8c1d2f;font-weight:600}
+#v2 .v2why b{display:block;font-family:var(--display);font-weight:var(--display-w);font-size:clamp(19px,1.6vw,23px);line-height:1.2;margin:16px 0 10px}
+#v2 .v2why p{font-size:14.5px;line-height:1.6;color:#46505c;margin:0}
+#v2 .v2why a{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;border-bottom:1px solid currentColor}
+/* newsletter */
+#v2 .v2news{display:grid;grid-template-columns:1fr minmax(280px,460px);gap:32px;align-items:end;padding-bottom:44px;margin-bottom:44px;border-bottom:1px solid rgba(255,255,255,.16)}
+#v2 .v2news .eye{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9b9a6;font-weight:600;margin-bottom:12px}
+#v2 .v2news h3{font-family:var(--display);font-weight:var(--display-w);font-size:clamp(24px,2.4vw,34px);margin:0 0 12px;color:#fff}
+#v2 .v2news p{margin:0;max-width:60ch;line-height:1.6;color:#c9d1dc;font-size:15px}
+#v2 .v2news form{display:flex;border-bottom:1px solid rgba(255,255,255,.55)}
+#v2 .v2news input{flex:1;min-width:0;background:none;border:0;color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:14px 0;outline:none}#v2 .v2news input::placeholder{color:#a9b4c3}
+#v2 .v2news button{background:none;border:0;color:#fff;font:600 13px 'Hanken Grotesk',sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:0 0 0 16px}
+#v2 .v2sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:820px){
+#v2 .v2top{justify-content:center;font-size:12px;padding:7px 16px}#v2 .v2top .l,#v2 .v2top .r>a:not(.tel),#v2 .v2top .sep,#v2 .v2top .lang{display:none}
+#v2 #top{height:86svh;min-height:520px}
+#v2 .v2hero-in{bottom:36px}#v2 .v2slide .v2h{font-size:32px}#v2 .v2btns a{padding:13px 20px;font-size:14px}
+#v2 #categories{padding:64px 0!important}#v2 #categories .hd{padding:0 20px;margin-bottom:28px}#v2 #categories [data-scroll]{display:none}
+#v2 .v2arch{grid-auto-columns:42%;padding:0 20px;scroll-padding:0 20px;gap:14px}
+#v2 #collections div.v2colgrid,#v2 #vision>div,#v2 .v2news,#v2 .v2exp-grid,#v2 .v2plan{grid-template-columns:1fr!important}
+#v2 #trust div.v2why{grid-template-columns:1fr 1fr}#v2 .v2why>div{padding:22px 14px 24px 0;border-right:0}
+#v2 .v2colgrid .cap{flex-direction:column;gap:6px}
+}
+</style>
+<style>
+#v2 .v2exp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+#v2 .v2exp-grid>div{background:#fff;border:1px solid #e7e2da;border-radius:18px;padding:clamp(24px,2.4vw,34px)}
+#v2 .v2exp-grid b{display:block;font-family:var(--display);font-weight:var(--display-w);font-size:22px;margin:14px 0 10px}
+#v2 .v2exp-grid p{margin:0;color:#46505c;line-height:1.6;font-size:15px}#v2 .v2exp-grid .k{font-size:12px;letter-spacing:.18em;color:#8c1d2f;font-weight:600}
+#v2 .v2plan{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,4vw,64px);align-items:start}
+#v2 .v2plan h3{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8c1d2f;margin:26px 0 10px}
+#v2 .v2plan .info p{margin:0;line-height:1.7;font-size:16px}
+#v2 #tour video{width:100%;display:block;border-radius:24px;background:#13243b;aspect-ratio:16/9;object-fit:cover}
+</style>
+</head>
+<body data-v2 data-live="/experience-centre/">
+<div id="v2" style="--accent:#8c1d2f;--display:'Hanken Grotesk',sans-serif;--display-w:400;overflow-x:clip">
+
+  
+
+
+<div class="v2top"><span class="l">Have product questions? We’re here to help. <a href="be-contact.html?live=%2Fcontact%2F">Contact our experts</a></span><span class="r"><a href="be-post.html?live=%2Ftrade-program%2F">Trade program</a><span class="sep" aria-hidden="true">|</span><a href="be-contact.html?live=%2Fcontact%2F">Contact</a><span class="sep" aria-hidden="true">|</span><a class="tel" href="tel:+19059440060">(905) 944-0060</a><span class="sep" aria-hidden="true">|</span><span class="lang"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>EN</span><span class="sep" aria-hidden="true">|</span><div class="cur v2cur" role="group" aria-label="Currency"><button type="button" data-cur="CAD">CAD</button><button type="button" data-cur="USD">USD</button></div></span></div>
+
+<header data-close-menu style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #e7e2da">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(20px,3.4vw,40px)">
+    <div style="display:flex;align-items:center;gap:clamp(10px,1.8vw,26px);min-width:0"><a href="bathemp-v2.html" aria-label="Bath Emporium" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><path fill="#1f5ea8" d="M20 3.5c6.2 8.6 11.5 15 11.5 21.8a11.5 11.5 0 0 1-23 0C8.5 18.5 13.8 12.1 20 3.5z"/><path d="M14.6 26.4a5.6 5.6 0 0 0 5.6 5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Bath<br>Emporium</span></a><span style="width:1px;height:34px;background:#d9d2c6;flex:none"></span><a href="castle.html" aria-label="Castle Kitchens" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><path fill="#8c1d2f" d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Castle<br>Kitchens</span></a><span style="width:1px;height:34px;background:#d9d2c6;flex:none"></span><a href="ck-appliances.html?live=%2Fappliances%2F" aria-label="Castle Appliances" style="display:flex;align-items:center;gap:10px;flex:none;color:#13243b"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><rect x="7" y="3.5" width="26" height="29.5" rx="1.6" fill="#8c1d2f"/><rect x="9" y="32.5" width="4" height="3.5" rx=".6" fill="#8c1d2f"/><rect x="27" y="32.5" width="4" height="3.5" rx=".6" fill="#8c1d2f"/><g fill="#fff"><circle cx="11" cy="7" r="1.35"/><circle cx="14.6" cy="7" r="1.35"/><circle cx="25.4" cy="7" r="1.35"/><circle cx="29" cy="7" r="1.35"/><circle cx="18.3" cy="7" r=".6"/><circle cx="20" cy="7" r=".6"/><circle cx="21.7" cy="7" r=".6"/><rect x="7" y="10.3" width="26" height="1.1"/><rect x="11" y="13.6" width="18" height="1.8" rx=".9"/></g><rect x="11.4" y="17.8" width="17.2" height="11.4" rx="1" fill="none" stroke="#fff" stroke-width="1.6"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#13243b">Castle<br>Appliances</span></a></div>
+    <div style="display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);font-size:14.5px;font-weight:500;white-space:nowrap;flex:none">
+      <button class="tool" type="button" aria-label="Search" data-open-search><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><a class="tool hide-sm" href="be-account.html?live=%2Fmy-account%2F" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a><a class="tool" href="be-wishlist.html?live=%2Fwishlist%2F" aria-label="Wishlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg><span class="n" data-wish-n></span></a><a class="tool" href="be-cart.html?live=%2Fcart%2F" aria-label="Cart" data-open-cart><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="n" data-cart-n></span></a>
+      <a href="#inquire" style="background:#8c1d2f;color:#fff;padding:11px 20px;border-radius:999px" class="v2h2">Inquire</a><button class="tool v2burger" type="button" aria-label="Menu" data-open-drawer><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav style="display:flex;justify-content:space-between;gap:clamp(10px,1.6vw,28px);padding:11px clamp(20px,3.4vw,40px);border-top:1px solid #eee9e1;font-size:clamp(12.5px,1.4vw,14px);font-weight:500;white-space:nowrap;overflow-x:auto;scrollbar-width:none"><a href="be-shop.html?live=%2Fbathroom-products-categories%2F" aria-haspopup="true" data-menu="bath">Bath</a><a href="be-shop.html?live=%2Fkitchen-products-categories%2F" aria-haspopup="true" data-menu="kitchen">Kitchen</a><a href="ck-appliances.html?live=%2Fappliances%2F" aria-haspopup="true" data-menu="appliances">Appliances</a><a href="ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F" aria-haspopup="true" data-menu="outdoor">Outdoor</a><a href="be-service.html?live=%2Fdesign-services%2F" aria-haspopup="true" data-menu="services">Services</a><a href="be-brands.html?live=%2Four-brands%2F" data-close-menu>Brands</a><a href="be-experience-v2.html" data-close-menu>Experience Center</a><a href="be-category.html?live=%2Fproduct-category%2Fsale-items%2F" data-close-menu style="color:#8c1d2f;font-weight:600">Sale</a></nav>
+  <div data-mega hidden data-close-menu class="v2mega">
+      <div data-mega-cols></div>
+      <a href="#" data-mega-feat class="v2mega-all"><span data-mega-label></span> <span aria-hidden="true">→</span></a>
+    </div>
+
+</header>
+
+<section id="top" data-overlay>
+  <video data-hero-video autoplay muted loop playsinline poster="img/bath-showroom-1800.webp" src="video/bath-showroom.mp4"></video>
+  <div class="shade"></div>
+  <div class="v2hero-in"><div class="v2slides"><div data-slide class="v2slide"><div class="eye">Experience Centre</div><h1 class="v2h">Experience Luxury in Person</h1><p class="sub"><em>See the finishes. Feel the materials. Experience the technology.</em><br><br>Our Markham Experience Centre is more than a showroom. It is a space to discover, compare and experience exceptional products before making decisions for your home. Explore working displays, discover the latest innovations and find inspiration in beautifully designed spaces.</p></div></div><div class="v2btns"><a href="#tour" class="b1">Take a Showroom Tour</a><a href="#plan" class="b2">Plan your visit</a></div></div>
+</section>
+
+<section id="tour" style="padding:90px 40px 0"><div data-reveal style="margin-bottom:28px" class="v2sec"><div class="eye">Showroom tour</div><h2>Walk through the <em>Experience Centre</em></h2></div><video controls muted playsinline preload="metadata" poster="img/bath-showroom-1800.webp" src="video/bath-showroom.mp4" aria-label="Showroom walkthrough video"></video></section>
+
+<section id="why" class="v2sec" style="padding:110px 40px 0"><div data-reveal style="margin-bottom:40px"><div class="eye">Why visit</div><h2>Why choose our <em>Experience Centre?</em></h2></div><div class="v2exp-grid"><div data-reveal><span class="k">01</span><b>On Display. In Stock.</b><p>An extensive selection of premium products on display, with locally stocked inventory ready for your project.</p></div><div data-reveal><span class="k">02</span><b>Expert Guidance</b><p>Experienced specialists ready to assist with design, product selections, technical specifications and project requirements.</p></div><div data-reveal><span class="k">03</span><b>A Complete Home Experience</b><p>Everything your luxury home deserves, brought together in one exceptional destination.</p></div><div data-reveal><span class="k">04</span><b>World-Class Brands</b><p>An authorized dealer of leading luxury brands, offering authentic products backed by manufacturer warranties.</p></div><div data-reveal><span class="k">05</span><b>25+ Years of Excellence</b><p>Trusted expertise and personalized service for homeowners, designers, architects and builders.</p></div><div data-reveal><span class="k">06</span><b>Open 7 Days a Week</b><p>Discover our collections and connect with our knowledgeable team at your convenience.</p></div></div></section>
+
+<section id="steps" class="v2sec" style="padding:110px 40px 0"><div data-reveal style="margin-bottom:40px"><div class="eye">From inspiration to extraordinary living</div><h2>Your vision. <em>Our expertise.</em></h2></div><div class="v2why" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div data-reveal style="border-right:1px solid rgba(19,36,59,.14)"><span class="k">01</span><b>Share Your Vision</b><p>Bring your architectural plans, inspiration images or simply your ideas.</p></div><div data-reveal style="border-right:1px solid rgba(19,36,59,.14)"><span class="k">02</span><b>Explore the Possibilities</b><p>Work with our specialists to discover products, materials, finishes and solutions tailored to your home.</p></div><div data-reveal style="border-right:1px solid rgba(19,36,59,.14)"><span class="k">03</span><b>Bring It All Together</b><p>Receive personalized recommendations, coordinated product selections and a clear direction for your project.</p></div></div></section>
+
+<section id="plan" class="v2sec" style="padding:110px 40px 120px"><div class="v2plan"><div class="info" data-reveal><div class="eye">Plan your showroom experience</div><h2>Your dream home <em>begins here.</em></h2><p style="color:#46505c;margin-top:18px">Whether you’re building a new home, planning a renovation or searching for the perfect finishing touches, our team is here to help bring your vision to life. Visit us at your convenience or schedule a personalized consultation with our specialists.</p><h3>Visit our Experience Centre</h3><p>5 Shields Court, Unit 100<br>Markham, ON L3R 0G3</p><h3>Showroom hours</h3><p>Monday – Friday: 9 AM – 7 PM<br>Saturday: 9 AM – 5 PM<br>Sunday: 12 PM – 5 PM</p><h3>Connect with our team</h3><p><a href="tel:+19059440060" style="font-weight:700">(905) 944-0060</a></p></div><div data-reveal style="background:#13243b;color:#f7f4ef;border-radius:24px;padding:clamp(28px,3.4vw,48px)"><h2 style="color:#fff;margin-bottom:28px">Schedule your visit</h2><form data-inquiry style="display:grid;grid-template-columns:1fr 1fr;gap:22px 24px"><label style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Full name<input type="text" autocomplete="name" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none"></label><label style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Phone number<input type="tel" autocomplete="tel" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none"></label><label style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Email address<input type="email" autocomplete="email" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none"></label><label style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Preferred date<input type="date"  style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none"></label><label style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Preferred time<input type="time"  style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none"></label><div></div><fieldset style="grid-column:1/-1;border:0;padding:0;margin:0"><legend style="font-size:13px;color:#c9d1dc;margin-bottom:12px">What are you interested in?</legend><div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Luxury Bathrooms</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Custom Kitchens</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Premium Appliances</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Custom Millwork</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Tile &amp; Stone</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Lighting</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Outdoor Living</button><button type="button" data-chip aria-pressed="false" style="font:500 14px 'Hanken Grotesk',sans-serif;border:1px solid rgba(247,244,239,.35);background:transparent;color:#f7f4ef;padding:10px 16px;border-radius:999px;cursor:pointer">Complete Home</button></div></fieldset><label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;font-size:13px;color:#c9d1dc">Tell us about your project<textarea rows="3" style="background:transparent;border:0;border-bottom:1px solid rgba(247,244,239,.4);color:#fff;font:400 16px 'Hanken Grotesk',sans-serif;padding:10px 0;outline:none;resize:vertical"></textarea></label><div style="grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap"><button type="submit" class="v2btn" style="border:0;cursor:pointer;font-family:inherit">Book Your Showroom Experience →</button><span style="font-size:14px;color:#c9d1dc">Walk-ins are always welcome.</span></div></form><p data-sent hidden style="font-size:18px;margin:0">Thank you. Our team will confirm your visit shortly.</p></div></div></section>
+
+<section id="inquire" style="background:#13243b;color:#f7f4ef;padding:64px 40px 56px"><footer style="margin-top:0;padding-top:48px;border-top:1px solid rgba(255,255,255,.16)">
+    <div class="v2news"><div><div class="eye">Newsletter</div><h3>Stay Inspired</h3><p>Discover new collections, exclusive showroom events, design inspiration and the latest innovations in luxury living from Bath Emporium, Castle Kitchens and Castle Appliances.</p></div><form data-news><label for="v2news-email" class="v2sr">Email address</label><input id="v2news-email" type="email" required placeholder="Email address" autocomplete="email"><button type="submit">Subscribe</button></form></div>
+    <div style="display:flex;align-items:center;gap:clamp(14px,2vw,30px);flex-wrap:wrap;margin-bottom:48px"><a href="bathemp-v2.html" aria-label="Bath Emporium" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><path fill="#fff" d="M20 3.5c6.2 8.6 11.5 15 11.5 21.8a11.5 11.5 0 0 1-23 0C8.5 18.5 13.8 12.1 20 3.5z"/><path d="M14.6 26.4a5.6 5.6 0 0 0 5.6 5.6" fill="none" stroke="#13243b" stroke-width="2" stroke-linecap="round"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Bath<br>Emporium</span></a><span style="width:1px;height:34px;background:rgba(255,255,255,.3);flex:none"></span><a href="castle.html" aria-label="Castle Kitchens" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><path fill="#fff" d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Castle<br>Kitchens</span></a><span style="width:1px;height:34px;background:rgba(255,255,255,.3);flex:none"></span><a href="ck-appliances.html?live=%2Fappliances%2F" aria-label="Castle Appliances" style="display:flex;align-items:center;gap:10px;flex:none;color:#fff"><svg viewBox="0 0 40 40" aria-hidden="true" style="width:30px;height:30px;flex:none"><rect x="7" y="3.5" width="26" height="29.5" rx="1.6" fill="#fff"/><rect x="9" y="32.5" width="4" height="3.5" rx=".6" fill="#fff"/><rect x="27" y="32.5" width="4" height="3.5" rx=".6" fill="#fff"/><g fill="#13243b"><circle cx="11" cy="7" r="1.35"/><circle cx="14.6" cy="7" r="1.35"/><circle cx="25.4" cy="7" r="1.35"/><circle cx="29" cy="7" r="1.35"/><circle cx="18.3" cy="7" r=".6"/><circle cx="20" cy="7" r=".6"/><circle cx="21.7" cy="7" r=".6"/><rect x="7" y="10.3" width="26" height="1.1"/><rect x="11" y="13.6" width="18" height="1.8" rx=".9"/></g><rect x="11.4" y="17.8" width="17.2" height="11.4" rx="1" fill="none" stroke="#13243b" stroke-width="1.6"/></svg><span style="font:500 clamp(10.5px,1.15vw,13.5px)/1.18 'Cinzel',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#fff">Castle<br>Appliances</span></a></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:40px 32px">
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Shop</div><a href="be-shop.html?live=%2Fbathroom-products-categories%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h40">Bathroom</a><a href="be-shop.html?live=%2Fkitchen-products-categories%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h41">Kitchen</a><a href="be-brands.html?live=%2Four-brands%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h42">Brands</a><a href="be-category.html?live=%2Fproduct-category%2Fsale-items%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h43">Sale</a><a href="be-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h44">Display clearance</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Services</div><a href="be-service.html?live=%2Fdesign-services%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h45">Design services</a><a href="be-service.html?live=%2Finstallation-services%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h46">Installation</a><a href="be-quote.html?live=%2Fgetaquote%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h47">Get a quote</a><a href="be-projects.html?live=%2Fportfolio%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h48">Portfolio</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Help</div><a href="be-policy.html?live=%2Fshipping%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h49">Shipping</a><a href="be-policy.html?live=%2Freturns%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h50">Returns</a><a href="be-account.html?live=%2Fmy-account%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h51">My account</a><a href="be-about.html?live=%2Faboutus%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h52">About us</a><a href="be-contact.html?live=%2Fcontact%2F" style="color:#c9d1dc;font-size:14.5px" class="v2h53">Contact</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:14.5px;line-height:1.5;color:#c9d1dc"><div style="font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:6px">Showroom</div><span>5 Shields Court, Unit 100<br>Markham, ON</span><span>Mon–Fri 9–7 · Sat 9–5 · Sun 12–5</span><a href="tel:+19059440060" style="color:#fff">(905) 944-0060</a><a href="https://www.instagram.com/bathempcastlekitchens/" target="_blank" rel="noopener" style="color:#c9d1dc" class="v2h54">Instagram @bathempcastlekitchens</a></div>
+    </div>
+    <div style="margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#c9d1dc"><span>© 2026 Bath Emporium · Castle Kitchens · Castle Appliances</span><span>Free shipping on items under 70 lb across Canada and the USA</span></div>
+  </footer></section>
+
+
+</div>
+<nav class="v2-switch" aria-label="Prototype homepage variations"><a href="bathemp.html">Variation 1</a><a href="bathemp-v2.html" aria-current="page">Variation 2</a></nav>
+<script>window.V2_MENUS = {"bath": {"feat": "Shop all bathroom", "href": "be-shop.html?live=%2Fbathroom-products-categories%2F", "img": "img/bath-neorest-900.webp", "cols": [{"h": "Bathroom products", "links": [["Bathtubs", "be-category.html?live=%2Fproduct-category%2Fbathtubs%2F"], ["Freestanding bathtubs", "be-category.html?live=%2Fproduct-category%2Fbathtubs%2Ffreestanding-bathtubs%2F"], ["Bathroom vanities", "be-category.html?live=%2Fproduct-category%2Fbathroom-vanities%2F"], ["Bathroom faucets", "be-category.html?live=%2Fproduct-category%2Fbathroom-faucet%2F"], ["Toilets", "be-category.html?live=%2Fproduct-category%2Fbathroom-toilets%2F"], ["Smart toilets", "be-category.html?live=%2Fproduct-category%2Fbathroom-toilets%2Fintelligent-smart-toilets%2F"], ["Bathroom sinks", "be-category.html?live=%2Fproduct-category%2Fbathroom-sinks%2F"]]}, {"h": "Shower", "links": [["Shower kits", "be-category.html?live=%2Fproduct-category%2Fbathroom-faucet%2Fbath-shower-kit-geo%2F"], ["Shower columns", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbathroom-bathroom-shower-columns%2F"], ["Shower doors", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbathroom-shower-doors%2F"], ["Shower bases", "be-category.html?live=%2Fproduct-category%2Fbathroom-shower-bases%2F"], ["Shower drains", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbathroom-bathroom-shower-drains%2F"]]}, {"h": "Wall mounted", "links": [["Wall-mounted faucets", "be-category.html?live=%2Fproduct-category%2Fbathroom-faucet%2Fwall-mounted-bathroom-faucets%2F"], ["Wall-mounted tub fillers", "be-category.html?live=%2Fproduct-category%2Fbathroom-faucet%2Fwall-mounted-tub-fillers%2F"], ["Steam units", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbathroom-bathroom-steam-units%2F"]]}, {"h": "Accessories", "links": [["LED mirrors", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbath-accessories%2Fbathroom-mirrors%2F"], ["Medicine cabinets", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbath-accessories%2Fbathroom-medicine-cabinets%2F"], ["Towel & floor warmers", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbathroom-towelfloor-warmers%2F"], ["Bath accessories", "be-category.html?live=%2Fproduct-category%2Fbathroom%2Fbath-accessories%2F"]]}]}, "kitchen": {"feat": "Shop all kitchen", "href": "be-shop.html?live=%2Fkitchen-products-categories%2F", "img": "img/kit-reveal-900.webp", "cols": [{"h": "Kitchen", "links": [["Kitchen sinks", "be-category.html?live=%2Fproduct-category%2Fkitchen%2Fkitchen-sink-geo%2F"], ["Workstation sinks", "be-category.html?live=%2Fproduct-category%2Fkitchen%2Fkitchen-sink-geo%2Fworkstation-kitchen-sinks%2F"], ["Kitchen faucets", "be-category.html?live=%2Fproduct-category%2Fkitchen-faucets-geo%2F"], ["Pot fillers", "be-category.html?live=%2Fproduct-category%2Fkitchen-faucets-geo%2Fpot-fillers%2F"], ["Soap dispensers", "be-category.html?live=%2Fproduct-category%2Fkitchen%2Fkitchen-soap-dispensers%2F"], ["Kitchen accessories", "be-category.html?live=%2Fproduct-category%2Fkitchen%2Fkitchen-kitchen-accessories%2F"]]}, {"h": "Castle Kitchens", "links": [["Custom kitchen cabinets", "be-service.html?live=%2Fkitchen-cabinets%2F"], ["Kitchen appliances", "ck-appliances.html?live=%2Fappliances%2F"]]}]}, "services": {"feat": "See all services", "href": "be-projects.html?live=%2Fportfolio%2F", "img": "img/bath-stone-900.webp", "cols": [{"h": "Design", "links": [["Bathroom design", "be-service.html?live=%2Fbathroom-design-services%2F"], ["Kitchen design", "be-service.html?live=%2Fkitchen-design-services%2F"], ["Installation services", "be-service.html?live=%2Finstallation-services%2F"], ["Get a quote", "be-quote.html?live=%2Fgetaquote%2F"]]}, {"h": "Portfolio", "links": [["Bathroom projects", "be-projects.html?live=%2Fbathrooms%2F"], ["Kitchen projects", "be-projects.html?live=%2Fkitchens-portfolio%2F"], ["Closets", "be-projects.html?live=%2Fclosets-portfolio%2F"], ["Project videos", "be-projects.html?live=%2Frecent-project-videos%2F"]]}]}, "appliances": {"feat": "Shop all appliances", "href": "ck-appliances.html?live=%2Fappliances%2F", "img": "img/app-oak-900.webp", "cols": [{"h": "Cooking", "links": [["Ranges & stoves", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Franges%2F"], ["Wall ovens", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwall-ovens%2F"], ["Cooktops", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fcooktops%2F"], ["Range tops", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Franges%2Frange-tops%2F"], ["Microwaves", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fmicrowaves%2F"], ["Coffee machines", "ck-category.html?live=%2Fproduct-category%2Fcoffee-machines%2F"]]}, {"h": "Refrigeration", "links": [["Refrigerators", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2F"], ["Built-in refrigerators", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2Fbuilt-in-refrigerators%2F"], ["French door", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Frefrigerators%2Ffrench-door-refrigerators%2F"], ["Freezers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Ffreezers%2F"], ["Wine storage", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwine-storage%2F"]]}, {"h": "Cleaning & air", "links": [["Dishwashers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fdishwashers%2F"], ["Ventilation", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fventilation%2F"], ["Custom range hoods", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fventilation%2Fcustom-range-hoods%2F"], ["Washers & dryers", "ck-category.html?live=%2Fproduct-category%2Fappliances%2Fwashers-and-dryers%2F"]]}, {"h": "Offers", "links": [["All deals & promotions", "ck-promotion.html?live=%2Fspecial-offers-promotions%2F"], ["Thermador promotion", "ck-promotion.html?live=%2Fthermador-promotion%2F"], ["Miele", "ck-promotion.html?live=%2Fmiele-appliances%2F"], ["Monogram", "ck-promotion.html?live=%2Fmonogram-promotion-deals%2F"], ["Display clearance", "ck-category.html?live=%2Fproduct-category%2Fdisplay-clearance%2F"]]}]}, "outdoor": {"feat": "Shop all outdoor", "href": "ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F", "img": "img/out-kitchen-900.webp", "cols": [{"h": "Outdoor kitchens", "links": [["Outdoor kitchens Toronto", "ck-outdoor.html?live=%2Foutdoor-kitchens-toronto%2F"], ["Backyard kitchens", "ck-outdoor.html?live=%2Fbackyard-kitchens%2F"], ["Outdoor kitchen cabinets", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Foutdoor-kitchen-cabinets%2F"], ["Outdoor promotions", "ck-outdoor.html?live=%2Foutdoor-kitchens-promotions%2F"]]}, {"h": "Grills & ovens", "links": [["Built-in grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Fbuilt-in-grills%2F"], ["Freestanding grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Ffreestanding-grills%2F"], ["Pellet grills", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Fpellet-grills%2F"], ["Pizza ovens", "ck-category.html?live=%2Fproduct-category%2Foutdoor-kitchens%2Foutdoor-pizza-ovens%2F"]]}]}};</script>
+<script src="assets/site-bathemp.js"></script><script src="assets/content-bathemp.js"></script><script src="assets/templates.js"></script><script src="assets/group.js"></script>
+<script src="assets/v2.js" defer></script>
+</body></html>

@@ -44,8 +44,8 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const openMenu = k => {
     const m = M[k]; if (!m || !mega || innerWidth < 820) return;
-    cols.innerHTML = m.cols.map(c => `<div style="display:flex;flex-direction:column;gap:11px"><div style="font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8c1d2f;padding-bottom:12px;margin-bottom:4px;border-bottom:1px solid #e7e2da">${esc(c.h)}</div>${c.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join('')}</div>`).join('');
-    const f = q('[data-mega-feat]'); f.href = m.href; q('[data-mega-img]').style.backgroundImage = `url(${m.img})`; q('[data-mega-label]').textContent = m.feat;
+    cols.innerHTML = m.cols.map(c => `<div class="mcol"><div class="mh">${esc(c.h)}</div>${c.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join('')}</div>`).join('');
+    const f = q('[data-mega-feat]'); f.href = m.href; q('[data-mega-label]').textContent = m.feat; const im = q('[data-mega-img]'); if (im) im.style.backgroundImage = `url(${m.img})`;
     mega.hidden = false;
   };
   const closeMenu = () => { if (mega) mega.hidden = true; };
@@ -116,4 +116,22 @@
   }));
   const form = q('[data-inquiry]');
   if (form) form.addEventListener('submit', e => { e.preventDefault(); form.hidden = true; const s = q('[data-sent]'); if (s) s.hidden = false; });
+
+  /* ---------- client feedback 1: header over the hero video, hero messages, newsletter ---------- */
+  const hd = q('#v2 header'), heroSec = q('#top[data-overlay]');
+  if (hd && heroSec) {
+    const fit = () => { heroSec.style.marginTop = -hd.offsetHeight + 'px'; };
+    const tick = () => hd.classList.toggle('v2solid', scrollY > 30 || !!(mega && !mega.hidden));
+    fit(); tick(); addEventListener('resize', fit); addEventListener('scroll', tick, { passive: true });
+    if (mega) new MutationObserver(tick).observe(mega, { attributes: true, attributeFilter: ['hidden'] });
+  } else if (hd) hd.classList.add('v2solid');
+  const slides = qa('[data-slide]'), dots = qa('[data-dot]'); let si = 0, timer = 0;
+  const show = i => {
+    si = (i + slides.length) % slides.length;
+    slides.forEach((s, k) => { const on = k === si; s.style.opacity = on ? '1' : '0'; s.style.transform = on ? 'none' : 'translateY(14px)'; s.style.visibility = on ? 'visible' : 'hidden'; s.setAttribute('aria-hidden', String(!on)); });
+    dots.forEach((d, k) => d.setAttribute('aria-current', String(k === si)));
+  };
+  const restart = () => { clearInterval(timer); if (!reduced) timer = setInterval(() => show(si + 1), 6500); };
+  if (slides.length > 1) { dots.forEach((d, k) => d.addEventListener('click', () => { show(k); restart(); })); show(0); restart(); }
+  qa('[data-news]').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); f.outerHTML = '<p style="margin:0;color:#fff;font-size:15px">Thank you, you’re on the list.</p>'; })); // prototype: sends nothing
 })();

@@ -81,9 +81,9 @@
 
   /* ---------- icons ---------- */
   const ico = {
-    drop: '<svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M20 4.5c6 8.4 11 14.6 11 21A11 11 0 0 1 9 25.5c0-6.4 5-12.6 11-21z"/><path d="M14.5 27a5.5 5.5 0 0 0 5.5 5.5"/></svg>',
-    castle: '<svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"/></svg>',
-    oven: '<svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><rect x="6.5" y="5" width="27" height="30" rx="1"/><path d="M6.5 12h27M11 8.5h2M16.5 8.5h2M22 8.5h2"/><rect x="11" y="16.5" width="18" height="13.5"/></svg>',
+    drop: '<svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 3.5c6.2 8.6 11.5 15 11.5 21.8a11.5 11.5 0 0 1-23 0C8.5 18.5 13.8 12.1 20 3.5z"/><path d="M14.6 26.4a5.6 5.6 0 0 0 5.6 5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
+    castle: '<svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M8.5 35V15.5H6V5.5h5v4h4.5v-4h9v4H29v-4h5v10h-2.5V35H24v-7a4 4 0 0 0-8 0v7z"/></svg>',
+    oven: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="3.5" width="26" height="29.5" rx="1.6" fill="currentColor"/><rect x="9" y="32.5" width="4" height="3.5" rx=".6" fill="currentColor"/><rect x="27" y="32.5" width="4" height="3.5" rx=".6" fill="currentColor"/><g fill="#fff"><circle cx="11" cy="7" r="1.35"/><circle cx="14.6" cy="7" r="1.35"/><circle cx="25.4" cy="7" r="1.35"/><circle cx="29" cy="7" r="1.35"/><circle cx="18.3" cy="7" r=".6"/><circle cx="20" cy="7" r=".6"/><circle cx="21.7" cy="7" r=".6"/><rect x="7" y="10.3" width="26" height="1.1"/><rect x="11" y="13.6" width="18" height="1.8" rx=".9"/></g><rect x="11.4" y="17.8" width="17.2" height="11.4" rx="1" fill="none" stroke="#fff" stroke-width="1.6"/></svg>',
     search: '<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>',
     user: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
     heart: '<svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9-9.6C2 7.5 4.2 4.5 7.5 4.5c2 0 3.6 1.1 4.5 2.7.9-1.6 2.5-2.7 4.5-2.7 3.3 0 5.5 3 4.5 6.4-1.5 5-9 9.6-9 9.6z"/></svg>',
