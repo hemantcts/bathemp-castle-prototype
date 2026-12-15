@@ -134,4 +134,25 @@
   const restart = () => { clearInterval(timer); if (!reduced) timer = setInterval(() => show(si + 1), 6500); };
   if (slides.length > 1) { dots.forEach((d, k) => d.addEventListener('click', () => { show(k); restart(); })); show(0); restart(); }
   qa('[data-news]').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); f.outerHTML = '<p style="margin:0;color:#fff;font-size:15px">Thank you, you’re on the list.</p>'; })); // prototype: sends nothing
+
+  /* ---------- client feedback 2: category / best seller tabs, phone menu ---------- */
+  const tabs = qa('[data-tab]'), pick = t => tabs.forEach(b => {
+    const on = b === t; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => pick(b));
+    b.addEventListener('keydown', e => { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; const n = tabs[(i + 1) % tabs.length]; pick(n); n.focus(); }); // two tabs: both arrows go to the other one
+  });
+  const prices = () => { if (window.G) qa('[data-price]').forEach(p => { p.innerHTML = window.G.money(+p.dataset.price); }); };
+  document.addEventListener('cur:change', prices); prices();
+  // the slide-out menu comes from group.js with the variation 1 menu: show this page's menu instead
+  const panel = document.querySelector('#drawer .panel'), navLinks = qa('header nav > a');
+  if (panel && navLinks.length) {
+    panel.querySelectorAll(':scope > details, :scope > .lnk').forEach(x => x.remove());
+    panel.insertAdjacentHTML('beforeend', navLinks.map(a => {
+      const t = esc(a.textContent.trim()), m = M[a.dataset.menu];
+      return m ? `<details><summary>${t}</summary>${m.cols.map(c => `<ul>${c.links.map(([x, y]) => `<li><a href="${esc(y)}">${esc(x)}</a></li>`).join('')}</ul>`).join('')}<ul><li><a href="${esc(m.href)}"><b>${esc(m.feat)} →</b></a></li></ul></details>` : `<a class="lnk" href="${esc(a.getAttribute('href'))}">${t}</a>`;
+    }).join(''));
+    panel.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) document.getElementById('drawer').classList.remove('on'); });
+  }
 })();
