@@ -46,7 +46,7 @@
     const m = M[k]; if (!m || !mega || innerWidth < 820) return;
     const list = l => l.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(''), p = m.promo;
     cols.innerHTML = m.cols.map(c => `<div class="mcol">${(c.g || [c]).map(g => `<div class="mh">${g.u ? `<a href="${esc(g.u)}">${esc(g.h)}</a>` : esc(g.h)}</div>${list(g.links)}`).join('')}</div>`).join('')
-      + (p ? `<div class="mpromo">${p.img ? `<img alt="" src="${esc(p.img)}">` : ''}<b>${esc(p.h)}</b>${p.p ? `<p>${esc(p.p)}</p>` : ''}${list(p.links.map(([t, u]) => [t + '\u00a0→', u]))}</div>` : '');
+      + (p ? `<div class="mpromo${p.foot ? ' foot' : ''}">${p.img ? `<img alt="" src="${esc(p.img)}">` : ''}<b>${esc(p.h)}</b>${p.p ? `<p>${esc(p.p)}</p>` : ''}${list(p.links.map(([t, u]) => [t + '\u00a0→', u]))}</div>` : '');
     const f = q('[data-mega-feat]'); f.href = m.href; q('[data-mega-label]').textContent = m.feat; const im = q('[data-mega-img]'); if (im) im.style.backgroundImage = `url(${m.img})`;
     mega.hidden = false;
   };
@@ -97,9 +97,9 @@
       if (reduced) { w.classList.add('still'); return; }
       const st = w.querySelector('.stage'), W = st.clientWidth, H = st.clientHeight, r = w.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return;
       const p = clamp(((parseFloat(getComputedStyle(st).top) || 0) - r.top) / (r.height - H)), z = clamp(p / 0.72), ez = z * z * (3 - 2 * z);
-      // the door inside store-bath-1800.webp (1280x720), placed like object-fit:cover at 45% 40%
-      const k = Math.max(W / 1280, H / 720), x = (W - 1280 * k) * 0.45, y = (H - 720 * k) * 0.4;
-      const dl = x + 516 * k, dr = x + 642 * k, dt = y + 235 * k, db = y + 382 * k, cx = (dl + dr) / 2, cy = (dt + db) / 2;
+      // the door inside the photo (left top right bottom, photo width height), placed like object-fit:cover at 45% 0. Default: store-bath-1800.webp
+      const [x0, y0, x1, y1, iw, ih] = (w.dataset.door || '516 235 642 382 1280 720').split(' ').map(Number), k = Math.max(W / iw, H / ih), x = (W - iw * k) * 0.45, y = 0;
+      const dl = x + x0 * k, dr = x + x1 * k, dt = y + y0 * k, db = y + y1 * k, cx = (dl + dr) / 2, cy = (dt + db) / 2;
       const s = Math.max(cx / (cx - dl), (W - cx) / (dr - cx), cy / (cy - dt), (H - cy) / (db - cy)) ** ez, px = n => Math.max(0, n) + 'px';
       const out = w.querySelector('[data-walk-out]'), ins = w.querySelector('[data-walk-in]'), txt = w.querySelector('[data-walk-txt]'), hint = w.querySelector('[data-walk-hint]');
       out.style.transformOrigin = `${cx}px ${cy}px`; out.style.transform = `scale(${s})`;
@@ -107,6 +107,14 @@
       ins.style.opacity = clamp((z - 0.06) / 0.3); ins.firstElementChild.style.transform = `scale(${1.3 - 0.3 * ez})`;
       if (hint) hint.style.opacity = 1 - clamp(p / 0.15);
       if (txt) { const o = clamp((p - 0.7) / 0.18); txt.style.opacity = o; txt.style.visibility = o ? 'visible' : 'hidden'; }
+    });
+    /* client feedback 4: kitchen photo opens from a framed picture to full width */
+    qa('[data-grow]').forEach(w => {
+      if (reduced) { w.classList.add('still'); return; }
+      const st = w.querySelector('.stage'), r = w.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return;
+      const p = clamp((hh - r.top) / (r.height - st.clientHeight)), z = clamp(p / 0.6), e = 1 - z * z * (3 - 2 * z), f = w.querySelector('[data-grow-frame]'), t = w.querySelector('[data-grow-txt]'), o = clamp((p - 0.5) / 0.2);
+      f.style.clipPath = `inset(${12 * e}% ${(mobile ? 9 : 19) * e}% round ${18 * e}px)`; f.firstElementChild.style.transform = `scale(${1 + 0.12 * e})`;
+      t.style.opacity = o; t.style.visibility = o ? 'visible' : 'hidden';
     });
     const mq = q('[data-marquee]');
     if (mq) { const r = mq.getBoundingClientRect(); mq.style.transform = !reduced ? `translateX(${-clamp((vh - r.top) / (vh + r.height)) * Math.max(0, mq.scrollWidth - vw + 80)}px)` : ''; }
