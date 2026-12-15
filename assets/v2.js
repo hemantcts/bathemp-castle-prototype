@@ -44,7 +44,9 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const openMenu = k => {
     const m = M[k]; if (!m || !mega || innerWidth < 820) return;
-    cols.innerHTML = m.cols.map(c => `<div class="mcol"><div class="mh">${esc(c.h)}</div>${c.links.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join('')}</div>`).join('');
+    const list = l => l.map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(''), p = m.promo;
+    cols.innerHTML = m.cols.map(c => `<div class="mcol">${(c.g || [c]).map(g => `<div class="mh">${g.u ? `<a href="${esc(g.u)}">${esc(g.h)}</a>` : esc(g.h)}</div>${list(g.links)}`).join('')}</div>`).join('')
+      + (p ? `<div class="mpromo">${p.img ? `<img alt="" src="${esc(p.img)}">` : ''}<b>${esc(p.h)}</b>${p.p ? `<p>${esc(p.p)}</p>` : ''}${list(p.links.map(([t, u]) => [t + '\u00a0→', u]))}</div>` : '');
     const f = q('[data-mega-feat]'); f.href = m.href; q('[data-mega-label]').textContent = m.feat; const im = q('[data-mega-img]'); if (im) im.style.backgroundImage = `url(${m.img})`;
     mega.hidden = false;
   };
@@ -89,6 +91,23 @@
       const side = vw < 700 ? 12 : 40; // narrower frame on phones
       media.style.clipPath = `inset(${k * 16}px ${k * side}px ${k * 24}px round ${k * 22}px)`;
     }
+    /* client feedback 3: walk in through the front door. The photo zooms on the door while the showroom opens up inside the door frame. */
+    if (hd) root.style.setProperty('--hh', hh + 'px');
+    qa('[data-walk]').forEach(w => {
+      if (reduced) { w.classList.add('still'); return; }
+      const st = w.querySelector('.stage'), W = st.clientWidth, H = st.clientHeight, r = w.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return;
+      const p = clamp(((parseFloat(getComputedStyle(st).top) || 0) - r.top) / (r.height - H)), z = clamp(p / 0.72), ez = z * z * (3 - 2 * z);
+      // the door inside store-bath-1800.webp (1280x720), placed like object-fit:cover at 45% 40%
+      const k = Math.max(W / 1280, H / 720), x = (W - 1280 * k) * 0.45, y = (H - 720 * k) * 0.4;
+      const dl = x + 516 * k, dr = x + 642 * k, dt = y + 235 * k, db = y + 382 * k, cx = (dl + dr) / 2, cy = (dt + db) / 2;
+      const s = Math.max(cx / (cx - dl), (W - cx) / (dr - cx), cy / (cy - dt), (H - cy) / (db - cy)) ** ez, px = n => Math.max(0, n) + 'px';
+      const out = w.querySelector('[data-walk-out]'), ins = w.querySelector('[data-walk-in]'), txt = w.querySelector('[data-walk-txt]'), hint = w.querySelector('[data-walk-hint]');
+      out.style.transformOrigin = `${cx}px ${cy}px`; out.style.transform = `scale(${s})`;
+      ins.style.clipPath = `inset(${px(cy - (cy - dt) * s)} ${px(W - cx - (dr - cx) * s)} ${px(H - cy - (db - cy) * s)} ${px(cx - (cx - dl) * s)})`;
+      ins.style.opacity = clamp((z - 0.06) / 0.3); ins.firstElementChild.style.transform = `scale(${1.3 - 0.3 * ez})`;
+      if (hint) hint.style.opacity = 1 - clamp(p / 0.15);
+      if (txt) { const o = clamp((p - 0.7) / 0.18); txt.style.opacity = o; txt.style.visibility = o ? 'visible' : 'hidden'; }
+    });
     const mq = q('[data-marquee]');
     if (mq) { const r = mq.getBoundingClientRect(); mq.style.transform = !reduced ? `translateX(${-clamp((vh - r.top) / (vh + r.height)) * Math.max(0, mq.scrollWidth - vw + 80)}px)` : ''; }
     const hs = q('[data-hscroll]'), tr = q('[data-hscroll-track]'), bar = q('[data-hscroll-bar]');
@@ -151,7 +170,7 @@
     panel.querySelectorAll(':scope > details, :scope > .lnk').forEach(x => x.remove());
     panel.insertAdjacentHTML('beforeend', navLinks.map(a => {
       const t = esc(a.textContent.trim()), m = M[a.dataset.menu];
-      return m ? `<details><summary>${t}</summary>${m.cols.map(c => `<ul>${c.links.map(([x, y]) => `<li><a href="${esc(y)}">${esc(x)}</a></li>`).join('')}</ul>`).join('')}<ul><li><a href="${esc(m.href)}"><b>${esc(m.feat)} →</b></a></li></ul></details>` : `<a class="lnk" href="${esc(a.getAttribute('href'))}">${t}</a>`;
+      return m ? `<details><summary>${t}</summary>${[...m.cols.flatMap(c => c.g || [c]), ...(m.promo ? [m.promo] : [])].map(c => `<ul>${c.u ? `<li><a href="${esc(c.u)}">${esc(c.h)}</a></li>` : ''}${c.links.map(([x, y]) => `<li><a href="${esc(y)}">${esc(x)}</a></li>`).join('')}</ul>`).join('')}<ul><li><a href="${esc(m.href)}"><b>${esc(m.feat)} →</b></a></li></ul></details>` : `<a class="lnk" href="${esc(a.getAttribute('href'))}">${t}</a>`;
     }).join(''));
     panel.addEventListener('click', e => { if (e.target.closest('a[href^="#"]')) document.getElementById('drawer').classList.remove('on'); });
   }
