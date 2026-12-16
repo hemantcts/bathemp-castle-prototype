@@ -1,7 +1,7 @@
 /* Bath Emporium: menus, footer, homepage products and the address map.
    Every link is written as the LIVE address it will keep (SEO); group.js turns it into the matching prototype page. */
 window.SITE = {
-  id: 'bathemp', pre: 'be', home: 'bathemp.html', other: 'castle.html', active: ['bath'], usd: true, legal: 'Bath Emporium', name: 'Bath Emporium',
+  id: 'bathemp', pre: 'be', home: 'bathemp-v2.html', other: 'castle-v2.html', active: ['bath'], usd: true, legal: 'Bath Emporium', name: 'Bath Emporium',
   util: 'Free shipping on most items · Canada &amp; USA',
   menu: [
     { label: 'Bathroom', mega: [

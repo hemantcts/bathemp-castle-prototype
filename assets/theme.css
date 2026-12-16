@@ -282,12 +282,8 @@ body[data-page=home] .tile:hover span svg{transform:translateX(6px)}
 .center-sh .grating{margin-left:auto;margin-right:auto}
 body[data-page=home] .sec.reviews{background:var(--ivory)!important}
 
-/* prototype: homepage variation switch (sits above the 'Prototype pages' button) */
-.v2-switch{position:fixed;left:16px;bottom:72px;z-index:95;display:flex;gap:2px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 6px 24px rgba(19,36,59,.22);font:600 12.5px var(--body)}
-.v2-switch a{padding:8px 13px;border-radius:999px;color:var(--navy)}.v2-switch a[aria-current]{background:var(--navy);color:#fff}
-
-/* client review: hide prototype helpers (variation switch, Prototype pages) and the chat placeholder */
-.v2-switch,#tswitch,#chat{display:none!important}
+/* client review: hide prototype helpers (Prototype pages) and the chat placeholder */
+#tswitch,#chat{display:none!important}
 
 /* phones: the brand strip (and its marquee track) stays inside the screen */
 .brandsec .logos,body .brandsec .logos{min-width:0;max-width:100%;width:100%}
@@ -307,4 +303,10 @@ body[data-page=home] .sec.reviews{background:var(--ivory)!important}
   .bar .tools{grid-area:tools!important}
   .bar .burger,.bar .tools .tool{height:46px}
 }
-@media (max-width:360px){.bar .trio .logo b{font-size:9.5px!important;letter-spacing:.1em!important}.bar .trio .logo svg{width:20px!important;height:20px!important}}
+@media (max-width:389px){.bar .trio .logo b{font-size:9.5px!important;letter-spacing:.1em!important}.bar .trio .logo svg{width:20px!important;height:20px!important}}
+@media (max-width:345px){.bar .trio .logo b{font-size:8.5px!important;letter-spacing:.06em!important}.bar .trio .logo{gap:5px!important}.bar .trio .logo svg{width:18px!important;height:18px!important}}
+/* 16px fields: iPhones zoom the page when a smaller field is tapped */
+@media (max-width:820px){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}}
+/* wide tables in articles scroll sideways inside the page */
+@media (max-width:520px){.prose table{display:block;overflow-x:auto}}
+@media (max-width:820px){.pbanner .wrap{padding-top:36px}}

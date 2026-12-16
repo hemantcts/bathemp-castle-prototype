@@ -94,7 +94,10 @@
     /* client feedback 3: walk in through the front door. The photo zooms on the door while the showroom opens up inside the door frame. */
     if (hd) root.style.setProperty('--hh', hh + 'px');
     qa('[data-walk]').forEach(w => {
-      if (reduced) { w.classList.add('still'); return; }
+      // text taller than the pinned screen (short phones, phones on their side): show the section without the scroll effect
+      const btns = w.querySelector('.v2btns'), need = btns ? w.querySelector('.v2slides').offsetHeight + btns.offsetHeight + hh + 110 : w.querySelector('.tx').offsetHeight + hh;
+      const still = reduced || need > vh; w.classList.toggle('still', still);
+      if (still) { w.querySelectorAll('[data-walk-out],[data-walk-in],[data-walk-txt]').forEach(e => { e.style.cssText = ''; }); return; }
       const st = w.querySelector('.stage'), W = st.clientWidth, H = st.clientHeight, r = w.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return;
       const p = clamp(((parseFloat(getComputedStyle(st).top) || 0) - r.top) / (r.height - H)), z = clamp(p / 0.72), ez = z * z * (3 - 2 * z);
       // the door inside the photo (left top right bottom, photo width height), placed like object-fit:cover at 45% 0. Default: store-bath-1800.webp

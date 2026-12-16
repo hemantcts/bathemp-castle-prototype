@@ -1,7 +1,7 @@
 /* Castle Kitchens / Castle Appliances: menus, footer, homepage products and the address map.
    Every link is written as the LIVE address it will keep (SEO); group.js turns it into the matching prototype page. */
 window.SITE = {
-  id: 'castle', pre: 'ck', home: 'castle.html', other: 'bathemp.html', active: ['kitchens', 'appliances'], usd: false, legal: 'Castle Kitchens', name: 'Castle Kitchens',
+  id: 'castle', pre: 'ck', home: 'castle-v2.html', other: 'bathemp-v2.html', active: ['kitchens', 'appliances'], usd: false, legal: 'Castle Kitchens', name: 'Castle Kitchens',
   util: 'CAD pricing · Delivery across Ontario',
   menu: [
     { label: 'Custom kitchens', mega: [

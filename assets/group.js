@@ -11,7 +11,7 @@
   /* ---------- address map: live address (kept for SEO) -> prototype template ---------- */
   const ROUTES = {
     be: [
-      [/^\/$/, 'bathemp.html', 'Home'],
+      [/^\/$/, 'bathemp-v2.html', 'Home'],
       [/^\/(shop|bathroom-products-categories|kitchen-products-categories)\/$/, 'be-shop.html', 'Shop / department'],
       [/^\/product-category\//, 'be-category.html', 'Product category'],
       [/^\/product\//, 'be-product.html', 'Product'],
@@ -23,7 +23,7 @@
       [/^\/getaquote\/$/, 'be-quote.html', 'Get a quote'],
       [/^\/(design-services|bathroom-design-services|kitchen-design-services|installation-services|kitchen-cabinets)\/$/, 'be-service.html', 'Service page'],
       [/^\/(portfolio|bathrooms|kitchens-portfolio|closets-portfolio|office-library-portfolio|bar-portfolio|recent-project-videos|laundry)\/$/, 'be-projects.html', 'Portfolio'],
-      [/^\/experience-centre\/$/, 'be-experience.html', 'Experience Centre (new)'],
+      [/^\/experience-centre\/$/, 'be-experience-v2.html', 'Experience Centre (new)'],
       [/^\/showroom\/$/, 'be-showroom.html', 'Showroom (new)'],
       [/^\/cart\/$/, 'be-cart.html', 'Cart (new)'],
       [/^\/checkout\/$/, 'be-checkout.html', 'Checkout (new)'],
@@ -37,7 +37,7 @@
       [/^\/[a-z0-9-]+\/$/, 'be-post.html', 'Article'],
     ],
     ck: [
-      [/^\/$/, 'castle.html', 'Home'],
+      [/^\/$/, 'castle-v2.html', 'Home'],
       [/^\/appliances\/$/, 'ck-appliances.html', 'Appliances landing'],
       [/^\/product-category\//, 'ck-category.html', 'Product category'],
       [/^\/product\//, 'ck-product.html', 'Product'],
@@ -95,8 +95,8 @@
     play: '<svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg>',
   };
   const brands = [
-    { id: 'bath', icon: 'drop', name: 'Bath', sub: 'Emporium', href: 'bathemp.html' },
-    { id: 'kitchens', icon: 'castle', name: 'Castle', sub: 'Kitchens', href: 'castle.html' },
+    { id: 'bath', icon: 'drop', name: 'Bath', sub: 'Emporium', href: 'bathemp-v2.html' },
+    { id: 'kitchens', icon: 'castle', name: 'Castle', sub: 'Kitchens', href: 'castle-v2.html' },
     { id: 'appliances', icon: 'oven', name: 'Castle', sub: 'Appliances', href: 'ck-appliances.html?live=%2Fappliances%2F' },
   ];
 
